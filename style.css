@@ -49,3 +49,4 @@ a{color:var(--accent);text-underline-offset:2px}
 .install-help{padding:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.5}.install-help summary{cursor:pointer;font-weight:650;min-height:32px}.install-help p{margin:6px 0}
 @media(min-width:700px){.app{box-shadow:0 0 30px #23292212;min-height:100vh}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.shared-panel{gap:8px}.live-status{font-size:13px;font-weight:650;color:var(--green)}

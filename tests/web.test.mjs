@@ -51,3 +51,21 @@ test('actual web application handlers: menu, order, personal price, server view 
   find(n=>n.tagName==='button'&&n.textContent.startsWith('6 pcs')).click();click('Add 1 to order',elements.footer);click('Review my order',elements.footer);has('Total unavailable',elements.footer);
 });
 test('fallback catalog retains both restaurants and all published photos',()=>{const d=parseCatalog(raw);assert.deepEqual(d.restaurants.map(r=>r.menu.length),[221,45]);assert.equal(Object.keys(d.photos).length,137)});
+
+import {initialOrder,addShared,changeShared,noteShared,decodeOrder,blankOrder} from '../lib/shared-model.js';
+test('shared model applies concurrent operations to latest order, tracks authors, preserves notes and unknown prices',()=>{
+ const d={id:'test-dish',name:'Test dish',price:123.45};
+ const a='owner',b='partner',one='a'.repeat(32),two='b'.repeat(32),three='c'.repeat(32);
+ let order=initialOrder({},'Water',a,()=>one);
+ order=addShared(order,d,1,'No salt',a,one);
+ order=addShared(order,d,2,'No salt',b,two);
+ order=addShared(order,d,1,'No salt',a,three);
+ order=changeShared(order,two,1);
+ order=noteShared(order,one,'No onions');
+ assert.equal(order.lines[one].quantity,2); assert.equal(order.lines[two].quantity,3);
+ assert.equal(order.lines[one].addedBy,a);assert.equal(order.lines[two].addedBy,b);
+ assert.equal(order.lines[one].note,'No onions');assert.equal(order.generalNote,'Water');
+ order=addShared(order,{...d,id:'unknown',price:null},1,'',b,three);
+ const cart=decodeOrder(order,[d]);assert.equal(cart[three].dish.price,null);assert.equal(cart[two].dish.price,123.45);
+ order=changeShared(order,two,-99);assert.ok(!order.lines[two]);assert.deepEqual(blankOrder(),{version:1,generalNote:''});
+});

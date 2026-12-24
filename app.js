@@ -1,3 +1,4 @@
+import {blankOrder,addShared,changeShared,noteShared,decodeOrder} from './lib/shared-model.js';
 import {parseCatalog,preferCatalog} from './lib/catalog.js';
 import {groupMenu,matchesMenuGroup} from './lib/variants.js';
 import {addSelection,changeQuantity,changeNote,summarize,peso,addedOrderLabel} from './lib/order.js';
@@ -30,9 +31,9 @@ const row=(...nodes)=>el('div',{class:'row'},nodes);
 const spread=(...nodes)=>el('div',{class:'row spread'},nodes);
 const section=(...nodes)=>el('div',{class:'section'},nodes);
 const sourceLink=(url,label)=>el('a',{href:url,target:'_blank',rel:'noopener noreferrer'},label);
-const summary=()=>summarize(cartWithPrices(cart,prices,selected?.id||''));
-const priceOf=d=>effectivePrice(prices,selected?.id||'',d);
-const override=d=>getPriceOverride(prices,selected?.id||'',d.id);
+const summary=()=>summarize(shared?cart:cartWithPrices(cart,prices,selected?.id||''));
+const priceOf=d=>shared?d.price:effectivePrice(prices,selected?.id||'',d);
+const override=d=>shared?undefined:getPriceOverride(prices,selected?.id||'',d.id);
 function priceLabel(d){return priceOf(d)===null?'Price not listed':(override(d)?'Your price ':'Est. ')+peso(priceOf(d))}
 function groupLabel(g){
   const vals=g.options.map(priceOf),known=vals.filter(x=>x!==null),personal=g.options.some(override);
@@ -55,13 +56,17 @@ function hideToast(){toast.hidden=true;clearTimeout(toastTimer)}
 function go(next,restore=false){hideToast();screen=next;render();window.scrollTo(0,restore?menuScroll:0)}
 function back(){if(screen==='menu')go('discover');else if(screen==='server')go('order');else if(screen==='price')go(priceReturn);else go('menu',true)}
 function openRestaurant(r){
+  if(connecting){showToast('Wait for the shared order setup to finish.');return}
+  if(shared&&selected.id!==r.id){alert('Leave or end the shared order before switching restaurants.');return}
+  if(shared){go('menu');return}
   if(selected&&selected.id!==r.id&&summary().count&&!confirm('Start a new order? Your current order will be cleared.'))return;
   if(!selected||selected.id!==r.id){cart={};generalNote=''}
   if(!selected||selected.id!==r.id||!summary().count){selected=r;selectedPhotos=catalog.photos}
   category='All';menuSearch='';menuScroll=0;go('menu');
 }
 function configure(g){menuScroll=window.scrollY;configuration=g;choice=g.options.length===1?g.options[0]:null;quantity=1;draftNote='';go('configure')}
-function add(){if(!choice)return;cart=addSelection(cart,choice,quantity,draftNote);const message='Added · '+addedOrderLabel(choice,quantity);go('menu',true);showToast(message)}
+async function add(){if(!choice||connecting)return;
+  if(shared){const d=choice,q=quantity,n=draftNote,uid=shared.uid,id=sharedSdk.lineId();if(await mutate(o=>addShared(o,d,q,n,uid,id))){go('menu',true);showToast('Added · '+addedOrderLabel(d,q))}return}cart=addSelection(cart,choice,quantity,draftNote);const message='Added · '+addedOrderLabel(choice,quantity);go('menu',true);showToast(message)}
 function openPrice(d,from){if(!priceStoreAvailable){alert('Saved prices could not be read. Restart MenuCache before editing.');return}priceDish=d;priceReturn=from;go('price')}
 function savePrice(amount){try{const next=setPriceOverride(prices,selected.id,priceDish.id,amount);localStorage.setItem(PRICE_KEY,serializePrices(next));prices=next;go(priceReturn)}catch{alert('Price could not be saved. Check available storage and try again.')}}
 function installHelp(){
@@ -80,6 +85,7 @@ function renderDiscover(){
   function update(){const hits=(catalog?.restaurants||[]).filter(r=>(r.name+' '+r.cuisine+' '+r.location).toLowerCase().includes(restaurantSearch.trim().toLowerCase()));list.replaceChildren(...hits.map(r=>button(row(el('div',{class:'restaurantMark',style:{backgroundColor:r.color}},r.name[0]),stack(el('h3',{},r.name),text(r.cuisine,'small'),text(r.location,'small')),el('span',{class:'chevron','aria-hidden':'true'},'›')),()=>openRestaurant(r),'restaurant')));if(!hits.length)list.append(text(catalog?'No restaurants found.':'Loading menu…'))}
   const refresh=button('Refresh menus',sync,'button secondary',{disabled:syncing});
   main.append(el('h1',{},'What are you having?'),text('Choose a restaurant and build your order at your own pace.'),input('Search restaurants or cuisine',restaurantSearch,v=>{restaurantSearch=v;update()}),spread(stack(text(syncing?'Checking for menu updates…':syncFailed?(catalog?'Update unavailable · using available menu':'Menu unavailable · try again'):source,'small'),catalog?text('Catalog: '+catalog.updatedAt,'small'):null),refresh),el('div',{class:'notice'},'Published menus and personal prices. Confirm dine-in prices with your server.'));
+  if(shared)main.append(sharedPanel());else {main.append(button(connecting?'Connecting…':'Join shared order',promptJoin,'button secondary',{disabled:connecting}));if(sharedError)main.append(text(sharedError,'error'));let saved;try{saved=localStorage.getItem(ROOM_KEY)}catch{}if(saved)main.append(button('Resume shared order',()=>join(saved),'button secondary',{disabled:connecting}))}
   if(!priceStoreAvailable)main.append(el('div',{class:'notice'},'Saved prices could not be loaded. Restart MenuCache before editing prices.'));
   main.append(list);const help=installHelp();if(help)main.append(help);update();
 }
@@ -93,7 +99,7 @@ function renderMenu(){
   main.append(el('div',{class:'menu-banner',style:{backgroundColor:selected.color}},el('h2',{},selected.name),text(selected.location),text(selected.cuisine,'small')));
   if(selected.menuSource)main.append(el('div',{class:'notice'},'Menu checked '+selected.menuSource.checkedOn+'. ',sourceLink(selected.menuSource.url,'Menu source'),'. Confirm availability and dine-in prices.'));
   if(selected.priceSource)main.append(el('div',{class:'notice'},'Estimates from '+selected.priceSource.label+'. ',sourceLink(selected.priceSource.url,'Price source')));
-  main.append(input('Search dishes',menuSearch,v=>{menuSearch=v;update()}),chips,list);update();
+  main.append(sharedPanel(),input('Search dishes',menuSearch,v=>{menuSearch=v;update()}),chips,list);update();
   setFooter(totals(),button('Review my order',()=>go('order'),'button',{disabled:!summary().count}));
 }
 function renderConfigure(){
@@ -105,9 +111,9 @@ function renderConfigure(){
       main.append(button(row(el('span',{class:'radio','aria-hidden':'true'}),stack(el('strong',{},d.variant?.label||d.name),text(priceLabel(d),'price'),d.description?text(d.description,'small'):null)),()=>{choice=d;render()},'option',{'aria-pressed':String(choice?.id===d.id)}))
     }
   }
-  if(choice){main.append(text(priceLabel(choice),'price'));if(choice.description&&configuration.options.length===1)main.append(text(choice.description));main.append(button(override(choice)?'Edit your price':choice.price===null?'Add price':'Edit price',()=>openPrice(choice,'configure'),'link-button'))}
+  if(choice){main.append(text(priceLabel(choice),'price'));if(choice.description&&configuration.options.length===1)main.append(text(choice.description));if(!shared)main.append(button(override(choice)?'Edit your price':choice.price===null?'Add price':'Edit price',()=>openPrice(choice,'configure'),'link-button'))}
   main.append(section(spread(el('span',{class:'label'},'Quantity'),qtyControl(quantity,()=>{quantity=Math.max(1,quantity-1);render()},()=>{quantity=Math.min(99,quantity+1);render()})),noteField('Special requests (optional)',draftNote,v=>draftNote=v,'Extra sauce, no onions, hot or iced, etc.'),text('Requests and prices are subject to confirmation by your server.','small')));
-  setFooter(button('Add '+quantity+' to order'+(choice&&priceOf(choice)!==null?' · '+peso(priceOf(choice)*quantity):''),add,'button',{disabled:!choice}));
+  setFooter(button('Add '+quantity+' to order'+(choice&&priceOf(choice)!==null?' · '+peso(priceOf(choice)*quantity):''),add,'button',{disabled:!choice||Boolean(shared&&(!connected||pending))}));
 }
 function renderPrice(){
   main.append(el('h2',{},'Your price'),text(priceDish.name),text('Save the price for this exact dish and branch on this device only.'));
@@ -118,14 +124,14 @@ function renderPrice(){
   if(override(priceDish))main.append(button('Restore published price',()=>savePrice(null),'button secondary'));
 }
 function renderOrder(){
-  main.append(el('h2',{},'Your order'),text(selected.name+' · '+selected.location));
+  main.append(el('h2',{},shared?'Shared order':'Your order'),text(selected.name+' · '+selected.location),sharedPanel());
   if(!summary().count){main.append(text('Your order is empty.'),button('Browse menu',()=>go('menu'),'button'));return}
   for(const [id,it] of Object.entries(cart)){
     const d=it.dish;
-    const update=delta=>{cart=changeQuantity(cart,d,delta,id);render()};
-    main.append(el('div',{class:'card order-card'},row(image(d),stack(el('h3',{},d.name),text(priceLabel(d),'price'))),spread(button(override(d)?'Edit your price':'Edit price',()=>openPrice(d,'order'),'link-button'),row(button('−',()=>update(-1),'circle minus',{'aria-label':'Decrease '+d.name}),el('strong',{},it.quantity),button('+',()=>update(1),'circle',{'aria-label':'Increase '+d.name,disabled:it.quantity>=99}))),noteField('Special requests',it.note,v=>cart=changeNote(cart,id,v),'Optional request'),button('Remove item',()=>{cart=changeQuantity(cart,d,-it.quantity,id);render()},'link-button')));
+    const update=delta=>{if(shared){mutate(o=>changeShared(o,id,delta));return}cart=changeQuantity(cart,d,delta,id);render()};
+    main.append(el('div',{class:'card order-card'},row(image(d),stack(el('h3',{},d.name),text(priceLabel(d),'price'),shared?text(it.addedBy===shared.uid?'Added by you':'Added by partner','small'):null)),spread(shared?text('Quantity','small'):button(override(d)?'Edit your price':'Edit price',()=>openPrice(d,'order'),'link-button'),row(button('−',()=>update(-1),'circle minus',{'aria-label':'Decrease '+d.name}),el('strong',{},it.quantity),button('+',()=>update(1),'circle',{'aria-label':'Increase '+d.name,disabled:it.quantity>=99}))),shared?sharedNote('Special requests',it.note,v=>mutate(o=>noteShared(o,id,v))):noteField('Special requests',it.note,v=>cart=changeNote(cart,id,v),'Optional request'),button('Remove item',()=>{if(shared){mutate(o=>changeShared(o,id,-99));return}cart=changeQuantity(cart,d,-it.quantity,id);render()},'link-button')));
   }
-  main.append(noteField('General requests',generalNote,v=>generalNote=v,'e.g. Extra plates or water'),text('Confirm dine-in prices and availability with the server.','small'),button('Clear order',()=>{if(confirm('Clear all dishes and requests?')){cart={};generalNote='';go('menu')}},'link-button'));
+  main.append(shared?sharedNote('General requests',generalNote,v=>mutate(o=>({...o,generalNote:v}))):noteField('General requests',generalNote,v=>generalNote=v,'e.g. Extra plates or water'),text('Confirm dine-in prices and availability with the server.','small'),button('Clear order',()=>{if(confirm('Clear all dishes and requests?')){if(shared){mutate(()=>blankOrder());return}cart={};generalNote='';go('menu')}},'link-button'));
   setFooter(totals(),button('Show to server',()=>go('server')));
 }
 function renderServer(){
@@ -149,6 +155,79 @@ async function start(){
   render();
   try{const res=await fetch('./catalog-fallback.json');if(!res.ok)throw Error('Missing fallback');const bundled=parseCatalog(await res.text());if(!catalog||preferCatalog(bundled,catalog)===bundled&&catalog.updatedAt!==bundled.updatedAt){catalog=bundled;source='Built-in menu'}}catch{}
   if(screen==='discover')render();sync();
+  const hash=globalThis.location?.hash??'';const invite=hash.match(/^#join=([a-f0-9]{32})$/)?.[1];
+  let savedRoom;try{savedRoom=localStorage.getItem(ROOM_KEY)}catch{}
+  if(invite||savedRoom){await join(invite||savedRoom,Boolean(invite));if(invite&&globalThis.history)history.replaceState(null,'',location.pathname+location.search)}
+}
+
+const ROOM_KEY='menucache-web:shared-room-v1';
+let shared=null, sharedSdk=null, connected=false,pending=false, connecting=false, stopRoom=null,stopConnection=null, sharedError='';
+async function sdk(){return sharedSdk??=await import('./lib/shared-order.js')}
+function remember(id){try{if(id)localStorage.setItem(ROOM_KEY,id);else localStorage.removeItem(ROOM_KEY)}catch{}}
+function stopSharing(keep=true){
+ stopRoom?.();stopConnection?.();stopRoom=stopConnection=null;shared=null;connected=false;pending=false;remember(null);if(!keep){cart={};generalNote=''}render()
+}
+function applyRoom(room){if(!shared)return;if(!room){stopSharing();showToast('Shared order ended. Your latest items are kept locally.');return}
+ const r=catalog?.restaurants.find(x=>x.id===room.restaurantId);
+ if(!r){sharedError='Restaurant is not in the current menu. Refresh menus first.';stopSharing(false);return}
+ if(!selected||selected.id!==r.id){selected=r;selectedPhotos=catalog.photos;category='All';menuSearch=''}
+ shared.owner=room.owner;shared.guest=room.guest??null;cart=decodeOrder(room.order,selected.menu);generalNote=room.order.generalNote??'';
+ // Do not interrupt text entry or a dish configuration. The local cart still receives the update.
+ if(screen!=='configure'&&!document.activeElement?.matches?.('input,textarea'))render();
+}
+async function connect(identity){
+ const room=await sharedSdk.getRoom(identity.id);
+ if(!catalog?.restaurants.some(x=>x.id===room.restaurantId))throw Error('Restaurant missing');
+ shared={...identity,owner:room.owner,guest:room.guest??null};remember(identity.id);
+ screen='menu';applyRoom(room);stopRoom=sharedSdk.watchRoom(identity.id,applyRoom,()=>{stopSharing();showToast('Shared order access ended. Latest items kept locally.')});
+ stopConnection=sharedSdk.watchConnection(value=>{connected=value;if(!document.activeElement?.matches?.('input,textarea'))render()});
+ render()
+}
+async function createShared(){
+ if(connecting||shared||!selected)return;
+ if(!confirm('Create a private shared order for '+selected.name+'? Current dishes and requests will sync. Shared orders use published prices.'))return;
+ const restaurantId=selected.id,initialCart=cart,initialNote=generalNote;
+ connecting=true;sharedError='';render();
+ try{const s=await sdk();await connect(await s.createRoom(restaurantId,initialCart,initialNote));showToast('Shared order created. Invite your partner.')}
+ catch{sharedError='Could not create shared order. Check internet, Firebase setup and database rules.'}
+ finally{connecting=false;render()}
+}
+async function join(id,explicit=true){
+ if(connecting||shared)return;
+ if(!/^[a-f0-9]{32}$/.test(id??'')){alert('Invalid invitation link');return}
+ connecting=true;sharedError='';render();
+ try{const s=await sdk();await connect(await s.joinRoom(id));if(explicit)showToast('Joined shared order')}
+ catch{sharedError='Could not join shared order. It may be full, ended, or offline. You can retry.'}
+ finally{connecting=false;render()}
+}
+function promptJoin(){const raw=prompt('Paste the shared order invitation link from your partner.');if(!raw)return;const id=raw.trim().match(/(?:#join=)?([a-f0-9]{32})$/)?.[1];if(!id){alert('Invalid invitation link');return}if(summary().count&&!confirm('Joining replaces your current local order. Continue?'))return;join(id)}
+async function invite(){
+ if(!shared)return;const url=new URL(location.href);url.hash='join='+shared.id;
+ try{if(navigator.share){await navigator.share({title:'MenuCache shared order',url:url.href});return}if(navigator.clipboard){await navigator.clipboard.writeText(url.href);showToast('Private invitation link copied');return}}catch(e){if(e.name==='AbortError')return}
+ prompt('Copy this private invitation link',url.href)
+}
+async function mutate(change){
+ if(!shared||!connected||pending){showToast('Wait until the shared order reconnects or finishes syncing.');return false}
+ pending=true;const id=shared.id;
+ try{const order=await sharedSdk.updateOrder(id,change);if(shared?.id!==id)return false;cart=decodeOrder(order,selected.menu);generalNote=order.generalNote??'';return true}
+ catch{showToast('Order not updated. Check connection and try again.');return false}
+ finally{pending=false;render()}
+}
+async function leaveShared(){
+ if(!shared)return;if(shared.uid===shared.owner){if(!confirm('End the shared order for both phones? Latest items will remain on your phone.'))return;try{await sharedSdk.endRoom(shared.id);stopSharing()}catch{showToast('Could not end session. Try again.')}}else{if(confirm('Leave this shared order? Latest items will be kept locally.'))stopSharing()}
+}
+function sharedNote(label,value,save){
+ const field=el('textarea',{class:'input',value,maxlength:300,disabled:!connected,'aria-label':label});
+ return el('div',{class:'stack'},el('span',{class:'label'},label),field,button('Save '+label.toLowerCase(),()=>save(field.value),'button secondary',{disabled:!connected||pending}))
+}
+function sharedPanel(){
+ const info=el('div',{class:'card stack shared-panel'});
+ if(!shared){info.append(button(connecting?'Connecting…':'Create shared order',createShared,'button secondary',{disabled:connecting}));if(sharedError)info.append(text(sharedError,'error'));return info}
+ info.append(spread(el('strong',{},'Shared order'),el('span',{class:'live-status'},pending?'Syncing…':connected?'● Live':'○ Offline')),text(shared.guest?'Both phones linked':'Waiting for your partner','small'),text('Shared orders use published estimates. Personal prices remain on your device.','small'));
+ if(shared.uid===shared.owner&&!shared.guest)info.append(button('Invite partner',invite,'button secondary'));
+ if(screen==='discover')info.append(button('Return to shared menu',()=>go('menu'),'button secondary'));
+ info.append(button(shared.uid===shared.owner?'End shared order':'Leave shared order',leaveShared,'link-button',{disabled:pending}));
+ return info;
 }
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;if(screen==='discover')render()});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});

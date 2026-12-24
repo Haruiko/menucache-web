@@ -13,3 +13,9 @@ Menus refresh from https://raw.githubusercontent.com/Haruiko/menucache-data/main
 ## Development
 
 No build process or third-party runtime dependencies. Serve the repository root via a local web server (for example, python -m http.server 8080), then open http://localhost:8080. Do not open index.html directly from the filesystem. Keep the schema and shared utilities in lib/ consistent with the native app; bump the service worker cache version whenever deploying updated web assets. Do not commit private data or credentials. The native app remains in its private repository.
+
+## Shared orders (Firebase Spark)
+
+The web app uses Firebase anonymous authentication and Realtime Database (Singapore) only when joining or creating a shared order. The public client configuration identifies MenuCache; it does not authorize access on its own. Only the owner and one invited anonymous user can read or edit a room. An invitation is a random 128-bit room identifier: share it privately. The owner can delete the room to revoke access; guest can leave locally and rejoin from the same browser identity. Clear browser data/uninstalling can lose the anonymous identity, so the owner may need a new room. Users can still build solo orders without Firebase.
+
+In the MenuCache Firebase console, enable Anonymous sign-in and create the database in locked mode, then open Realtime Database > Rules and publish the **entire contents of database.rules.json**. Never use public test rules. SDK is loaded on demand from Google's Firebase CDN. Shared transactions use published price estimates while personal edits remain on-device. Shared notes must be saved with their Save buttons. Shared editing requires connectivity; changes are confirmed by Firebase before success is shown. End the shared order when done to delete shared data. MenuCache does not send orders to restaurants.
