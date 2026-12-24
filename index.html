@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF8F3">
+  <meta name="description" content="Choose your dishes and show your order to your server.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <title>MenuCache</title>
+</head>
+<body>
+  <div class="app">
+    <header id="top"></header>
+    <main id="main"><p class="muted">Loading MenuCache…</p></main>
+    <footer id="footer" hidden></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>Enable JavaScript to use MenuCache.</noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

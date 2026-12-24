@@ -1,2 +1,15 @@
-# menucache-web
-MenuCache main website.
+# MenuCache Web
+
+Free, installable browser version of MenuCache. This is a static Progressive Web App (PWA), not a native iOS/Android installation package.
+
+## GitHub Pages
+
+In this repository, open Settings → Pages. Set Source to Deploy from a branch, select main and / (root), then Save. After deployment, visit https://haruiko.github.io/menucache-web/ .
+
+On iPhone, open the URL in Safari → Share → Add to Home Screen → Open as Web App (if shown). Android browsers may provide an Install app option.
+
+Menus refresh from https://raw.githubusercontent.com/Haruiko/menucache-data/main/catalog.json on startup and when using Refresh menus. For restaurant additions, prices or new dishes compatible with the current schema, only the public data repository needs an update. No build or account needed. GitHub may cache the online catalog. The bundled catalog is a fallback for new installations; the last valid online catalog is stored locally. A service worker caches the app shell after a successful online visit. Image links need connectivity and may fail. Personal prices are saved to this browser's local storage, separate from the native app. Orders are in memory only and not transmitted. Confirm dine-in availability and prices.
+
+## Development
+
+No build process or third-party runtime dependencies. Serve the repository root via a local web server (for example, python -m http.server 8080), then open http://localhost:8080. Do not open index.html directly from the filesystem. Keep the schema and shared utilities in lib/ consistent with the native app; bump the service worker cache version whenever deploying updated web assets. Do not commit private data or credentials. The native app remains in its private repository.

@@ -1,0 +1,3665 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24",
+  "restaurants": [
+    {
+      "id": "botejyu-sm-lipa",
+      "name": "Botejyu",
+      "cuisine": "Japanese cuisine",
+      "location": "SM City Lipa · Ground floor",
+      "color": "#F5E0CE",
+      "menuSource": {
+        "url": "https://botejyu.com.ph/",
+        "checkedOn": "2026-12-24"
+      },
+      "priceSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+        "checkedOn": "2026-12-24",
+        "label": "GrabFood delivery prices"
+      },
+      "menu": [
+        {
+          "id": "botejyu-salad-special-reg",
+          "name": "Botejyu Special Salad (Regular)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": 259,
+          "variant": {
+            "familyId": "variant:botejyu-salad-special-reg",
+            "name": "Botejyu Special Salad",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-salad-special-large",
+          "name": "Botejyu Special Salad (Large)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-salad-special-reg",
+            "name": "Botejyu Special Salad",
+            "label": "Large",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-salad-teriyaki-reg",
+          "name": "Chicken Teriyaki Salad (Regular)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": 339,
+          "variant": {
+            "familyId": "variant:botejyu-salad-teriyaki-reg",
+            "name": "Chicken Teriyaki Salad",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-salad-teriyaki-large",
+          "name": "Chicken Teriyaki Salad (Large)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-salad-teriyaki-reg",
+            "name": "Chicken Teriyaki Salad",
+            "label": "Large",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-salad-wakame-reg",
+          "name": "Wakame Salad (Regular)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": 178,
+          "variant": {
+            "familyId": "variant:botejyu-salad-wakame-reg",
+            "name": "Wakame Salad",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-salad-wakame-large",
+          "name": "Wakame Salad (Large)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-salad-wakame-reg",
+            "name": "Wakame Salad",
+            "label": "Large",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-stewed-beef-osaka-style",
+          "name": "Stewed Beef Osaka Style",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-edamame-reg",
+          "name": "Edamame (Regular)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": 138,
+          "variant": {
+            "familyId": "variant:botejyu-edamame-reg",
+            "name": "Edamame",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-edamame-large",
+          "name": "Edamame (Large)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-edamame-reg",
+            "name": "Edamame",
+            "label": "Large",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-custard",
+          "name": "Chawanmushi Egg Custard",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-creamy-carbonara",
+          "name": "Creamy Carbonara",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers",
+            "JPasta"
+          ],
+          "description": "",
+          "price": 512
+        },
+        {
+          "id": "botejyu-web-aromatic-sake-steamed-chicken",
+          "name": "Aromatic Sake Steamed Chicken",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": 247
+        },
+        {
+          "id": "botejyu-salad-seafood-reg",
+          "name": "Seafood Sashimi Salad (Regular)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-salad-seafood-reg",
+            "name": "Seafood Sashimi Salad",
+            "label": "Regular",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-salad-seafood-large",
+          "name": "Seafood Sashimi Salad (Large)",
+          "category": "Salads & appetizers",
+          "categories": [
+            "Salads & appetizers"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-salad-seafood-reg",
+            "name": "Seafood Sashimi Salad",
+            "label": "Large",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-breezy-watermelon",
+          "name": "Breezy Watermelon",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-grape-crush-delight",
+          "name": "Grape Crush Delight",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-green-apple-and-cucumber-fusion",
+          "name": "Green Apple And Cucumber Fusion",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-mango-shake",
+          "name": "Mango Shake",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-original-fruit-blend-mix",
+          "name": "Original Fruit Blend Mix",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-strawberry-milk-mix",
+          "name": "Strawberry Milk Mix",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tropical-green-mango",
+          "name": "Tropical Green Mango",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-tako-umami-3",
+          "name": "Umami Sauce & Mayo Takoyaki (3 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": 173,
+          "variant": {
+            "familyId": "variant:botejyu-tako-umami-3",
+            "name": "Umami Sauce & Mayo Takoyaki",
+            "label": "3 pcs",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-tako-umami-6",
+          "name": "Umami Sauce & Mayo Takoyaki (6 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-tako-umami-3",
+            "name": "Umami Sauce & Mayo Takoyaki",
+            "label": "6 pcs",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-all-star-takoyaki",
+          "name": "All Star Takoyaki",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": 339
+        },
+        {
+          "id": "botejyu-tako-original-3",
+          "name": "Original Sauce & Mayo Takoyaki (3 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": 173,
+          "variant": {
+            "familyId": "variant:botejyu-tako-original-3",
+            "name": "Original Sauce & Mayo Takoyaki",
+            "label": "3 pcs",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-tako-original-6",
+          "name": "Original Sauce & Mayo Takoyaki (6 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-tako-original-3",
+            "name": "Original Sauce & Mayo Takoyaki",
+            "label": "6 pcs",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-spicy-tartar-sauce-takoyaki",
+          "name": "Spicy Tartar Sauce Takoyaki",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-tako-bacon-3",
+          "name": "Smoked Bacon & Cheese Takoyaki (3 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": 155,
+          "variant": {
+            "familyId": "variant:botejyu-tako-bacon-3",
+            "name": "Smoked Bacon & Cheese Takoyaki",
+            "label": "3 pcs",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-tako-bacon-6",
+          "name": "Smoked Bacon & Cheese Takoyaki (6 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-tako-bacon-3",
+            "name": "Smoked Bacon & Cheese Takoyaki",
+            "label": "6 pcs",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-mt-fuji-french-fries",
+          "name": "Mt. Fuji French Fries",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-crab-croquette",
+          "name": "Crab Croquette",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-fried-prawn-platter",
+          "name": "Fried Prawn Platter",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-web-fried-prawn-platter",
+            "name": "Fried Prawn Platter",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-pork-tonkatsu",
+          "name": "Pork Tonkatsu",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-chicken-tatsuta",
+          "name": "Chicken Tatsuta",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-botekara-allstar",
+          "name": "Botekara Allstar",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-web-botekara-allstar",
+            "name": "Botekara Allstar",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-botekara-garlic",
+          "name": "Botekara Garlic (1 pc)",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 52
+        },
+        {
+          "id": "botejyu-web-botekara-soysauce",
+          "name": "Botekara Soy Sauce (1 pc)",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 52
+        },
+        {
+          "id": "botejyu-web-cheesy-pork-belly-tonpei",
+          "name": "Cheesy Pork Belly Tonpei",
+          "category": "Tonpei",
+          "categories": [
+            "Tonpei"
+          ],
+          "description": "",
+          "price": 477
+        },
+        {
+          "id": "botejyu-web-mixed-tonpei",
+          "name": "Mixed Tonpei",
+          "category": "Tonpei",
+          "categories": [
+            "Tonpei"
+          ],
+          "description": "",
+          "price": 489
+        },
+        {
+          "id": "botejyu-web-teppan-grilled-cheese-pork-gyoza",
+          "name": "Teppan Grilled Cheese Pork Gyoza",
+          "category": "Gyoza",
+          "categories": [
+            "Gyoza"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-teppan-grilled-pork-gyoza",
+          "name": "Teppan Grilled Pork Gyoza (5 pcs)",
+          "category": "Gyoza",
+          "categories": [
+            "Gyoza"
+          ],
+          "description": "",
+          "price": 282,
+          "variant": {
+            "familyId": "variant:botejyu-web-teppan-grilled-pork-gyoza",
+            "name": "Teppan Grilled Pork Gyoza",
+            "label": "5 pcs",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-bbq-mixed-yakiniku-platter",
+          "name": "BBQ Mixed Yakiniku Platter",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-mega-beef-shoulder-loin",
+          "name": "Mega Beef Shoulder Loin",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-pork-belly",
+          "name": "Pork Belly",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-samurai-sausage",
+          "name": "Samurai Sausage",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku",
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 408,
+          "variant": {
+            "familyId": "variant:botejyu-web-samurai-sausage",
+            "name": "Samurai Sausage",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-sukiyaki-beef-short-ribs",
+          "name": "Sukiyaki Beef Short Ribs",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tender-beef-short-ribs",
+          "name": "Tender Beef Short Ribs",
+          "category": "Yakiniku",
+          "categories": [
+            "Yakiniku"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-ramen-spicy-bbq",
+          "name": "Spicy Pork Tonkotsu Ramen with Grilled BBQ Pork",
+          "category": "Tonkotsu Ramen",
+          "categories": [
+            "Tonkotsu Ramen"
+          ],
+          "description": "",
+          "price": 719
+        },
+        {
+          "id": "botejyu-ramen-bbq",
+          "name": "Pork Tonkotsu Ramen with Grilled BBQ Pork",
+          "category": "Tonkotsu Ramen",
+          "categories": [
+            "Tonkotsu Ramen"
+          ],
+          "description": "",
+          "price": 684
+        },
+        {
+          "id": "botejyu-ramen-tonkotsu",
+          "name": "Pork Tonkotsu Ramen",
+          "category": "Tonkotsu Ramen",
+          "categories": [
+            "Tonkotsu Ramen"
+          ],
+          "description": "",
+          "price": 546
+        },
+        {
+          "id": "botejyu-web-luxury-pork-tonkotsu-ramen",
+          "name": "Luxury Pork Tonkotsu Ramen",
+          "category": "Tonkotsu Ramen",
+          "categories": [
+            "Tonkotsu Ramen"
+          ],
+          "description": "",
+          "price": 718
+        },
+        {
+          "id": "botejyu-ramen-miso",
+          "name": "Pork Miso Tonkotsu Ramen",
+          "category": "Authentic Miso Ramen",
+          "categories": [
+            "Authentic Miso Ramen"
+          ],
+          "description": "",
+          "price": 546
+        },
+        {
+          "id": "botejyu-ramen-miso-bbq",
+          "name": "Pork Miso Tonkotsu Ramen with Grilled BBQ Pork",
+          "category": "Authentic Miso Ramen",
+          "categories": [
+            "Authentic Miso Ramen"
+          ],
+          "description": "",
+          "price": 684
+        },
+        {
+          "id": "botejyu-ramen-spicy-miso",
+          "name": "Spicy Pork Miso Tonkotsu Ramen",
+          "category": "Authentic Miso Ramen",
+          "categories": [
+            "Authentic Miso Ramen"
+          ],
+          "description": "",
+          "price": 684
+        },
+        {
+          "id": "botejyu-ramen-spicy-miso-bbq",
+          "name": "Spicy Pork Miso Tonkotsu Ramen with Grilled BBQ Pork",
+          "category": "Authentic Miso Ramen",
+          "categories": [
+            "Authentic Miso Ramen"
+          ],
+          "description": "",
+          "price": 719
+        },
+        {
+          "id": "botejyu-web-chicken-paitan-ramen-stewed-minced-chicken",
+          "name": "Chicken Paitan Ramen Stewed Minced Chicken",
+          "category": "Paitan Ramen",
+          "categories": [
+            "Paitan Ramen"
+          ],
+          "description": "",
+          "price": 661
+        },
+        {
+          "id": "botejyu-web-chicken-paitan-ramen-with-aromatic-sake-steamed-chicken-thighs",
+          "name": "Chicken Paitan Ramen With Aromatic Sake Steamed Chicken Thighs",
+          "category": "Paitan Ramen",
+          "categories": [
+            "Paitan Ramen"
+          ],
+          "description": "",
+          "price": 719
+        },
+        {
+          "id": "botejyu-web-chicken-paitan-ramen",
+          "name": "Premium Chicken Paitan Ramen",
+          "category": "Paitan Ramen",
+          "categories": [
+            "Paitan Ramen",
+            "Tantanmen & Mazesoba"
+          ],
+          "description": "",
+          "price": 627
+        },
+        {
+          "id": "botejyu-web-umami-soy-sauce-ramen-with-grilled-bbq-pork",
+          "name": "Umami Soy Sauce Ramen with Grilled BBQ Pork",
+          "category": "Umami Ramen",
+          "categories": [
+            "Umami Ramen"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-umami-soy-sauce-ramen",
+          "name": "Umami Soy Sauce Ramen",
+          "category": "Umami Ramen",
+          "categories": [
+            "Umami Ramen"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-no-1-yuzu-salt-ramen-with-sake-steamed-chicken-thighs",
+          "name": "No. 1 Yuzu Salt Ramen with Sake-steamed Chicken Thighs",
+          "category": "Yuzu Ramen",
+          "categories": [
+            "Yuzu Ramen"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-no-1-yuzu-salt-ramen",
+          "name": "No. 1 Yuzu Salt Ramen",
+          "category": "Yuzu Ramen",
+          "categories": [
+            "Yuzu Ramen"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-mazesoba",
+          "name": "Mazesoba",
+          "category": "Tantanmen & Mazesoba",
+          "categories": [
+            "Tantanmen & Mazesoba"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-miso-tantanmen-with-stewed-minced-chicken",
+          "name": "Miso Tantanmen with Stewed Minced Chicken",
+          "category": "Tantanmen & Mazesoba",
+          "categories": [
+            "Tantanmen & Mazesoba"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-miso-tantanmen",
+          "name": "Miso Tantanmen",
+          "category": "Tantanmen & Mazesoba",
+          "categories": [
+            "Tantanmen & Mazesoba"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tempura-shrimp-ramen",
+          "name": "Tempura Shrimp Ramen",
+          "category": "Tantanmen & Mazesoba",
+          "categories": [
+            "Tantanmen & Mazesoba"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-rice",
+          "name": "Japanese White Rice",
+          "category": "Rice & soup",
+          "categories": [
+            "Rice & soup"
+          ],
+          "description": "",
+          "price": 92,
+          "variant": {
+            "familyId": "variant:botejyu-rice",
+            "name": "Japanese White Rice",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-miso-soup",
+          "name": "Miso Soup",
+          "category": "Rice & soup",
+          "categories": [
+            "Rice & soup"
+          ],
+          "description": "",
+          "price": 81
+        },
+        {
+          "id": "botejyu-web-rice-platter",
+          "name": "Rice Platter",
+          "category": "Rice & soup",
+          "categories": [
+            "Rice & soup"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-rice-set",
+          "name": "Rice Set",
+          "category": "Rice & soup",
+          "categories": [
+            "Rice & soup"
+          ],
+          "description": "",
+          "price": 132
+        },
+        {
+          "id": "botejyu-web-creamy-salmon-mayo-onigiri",
+          "name": "Creamy Salmon Mayo Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-omusubi-sushi",
+          "name": "Omusubi Sushi",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-prawn-tempura-onigiri",
+          "name": "Prawn Tempura Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": 104
+        },
+        {
+          "id": "botejyu-web-sesame-garlic-furikake",
+          "name": "Sesame Garlic Furikake",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-savory-salmon-flakes-onigiri",
+          "name": "Savory Salmon Flakes Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-spam-omusubi",
+          "name": "Spam Omusubi",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": 196,
+          "variant": {
+            "familyId": "variant:botejyu-web-spam-omusubi",
+            "name": "Spam Omusubi",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-spice-oasa-furikake",
+          "name": "Spice OASA Furikake",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-spicy-dynamite-crabstick-onigiri",
+          "name": "Spicy Dynamite Crabstick Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": 104
+        },
+        {
+          "id": "botejyu-web-sweet-and-tangy-chicken-soboro-onigiri",
+          "name": "Sweet And Tangy Chicken Soboro Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": 104
+        },
+        {
+          "id": "botejyu-web-tuna-mayo-fusion-onigiri",
+          "name": "Tuna Mayo Fusion Onigiri",
+          "category": "Onigiri",
+          "categories": [
+            "Onigiri"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-chef-s-choice-sushi-platter",
+          "name": "Chef's Choice Sushi Platter",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-crabstick-nigiri-sushi",
+          "name": "Crabstick Nigiri Sushi (2 pcs)",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 92
+        },
+        {
+          "id": "botejyu-web-maguro-combination",
+          "name": "Maguro Combination",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-maguro-nigiri-sushi",
+          "name": "Maguro Nigiri Sushi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-maguro-sashimi",
+          "name": "Maguro Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-pressed-salmon-sushi",
+          "name": "Pressed Salmon Sushi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-pressed-unagi-sushi",
+          "name": "Pressed Unagi Sushi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 1202
+        },
+        {
+          "id": "botejyu-web-salmon-combination",
+          "name": "Salmon Combination",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-salmon-nigiri-sushi",
+          "name": "Salmon Nigiri Sushi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-salmon-sashimi",
+          "name": "Salmon Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-shrimp-sashimi",
+          "name": "Shrimp Sashimi",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tamagoyaki-nigiri-sushi",
+          "name": "Tamagoyaki Nigiri Sushi (2 pcs)",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 92
+        },
+        {
+          "id": "botejyu-web-tamagoyaki",
+          "name": "Tamagoyaki",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-ajiwai-roll",
+          "name": "Ajiwai Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-california-roll",
+          "name": "California Roll (4 pcs)",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": 202
+        },
+        {
+          "id": "botejyu-web-dragon-roll",
+          "name": "Dragon Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-maguro-roll",
+          "name": "Maguro Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-osaka-roll",
+          "name": "Osaka Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-pepper-maguro-roll",
+          "name": "Pepper Maguro Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-rainbow-roll",
+          "name": "Rainbow Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-red-dragon-roll",
+          "name": "Red Dragon Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-salmon-addict-roll",
+          "name": "Salmon Addict Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-salmon-roll",
+          "name": "Salmon Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-shogun-roll",
+          "name": "Shogun Roll (4 pcs)",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": 339
+        },
+        {
+          "id": "botejyu-web-shrimp-roll",
+          "name": "Shrimp Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-spicy-maguro-roll",
+          "name": "Spicy Maguro Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-spicy-salmon-roll",
+          "name": "Spicy Salmon Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tokyo-roll",
+          "name": "Tokyo Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-aburi-roll",
+          "name": "Aburi Roll",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-tender-pork-katsu-rice-bowl",
+          "name": "Tender Pork Katsu Rice Bowl",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 523
+        },
+        {
+          "id": "botejyu-web-hokkaido-style-grilled-bbq-pork-rice-bowl",
+          "name": "Hokkaido Style Grilled BBQ Pork Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 431,
+          "variant": {
+            "familyId": "variant:botejyu-grab-hokkaido-style-grilled-pork-bbq-rice-bowl-mini",
+            "name": "Hokkaido Style Grilled BBQ Pork Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-ginger-pork-rice-bowl",
+          "name": "Ginger Pork Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 403,
+          "variant": {
+            "familyId": "variant:botejyu-grab-ginger-pork-rice-bowl-mini",
+            "name": "Ginger Pork Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-grilled-char-siu-pork-egg-rice-bowl",
+          "name": "Grilled Char Siu Pork Egg Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 443,
+          "variant": {
+            "familyId": "variant:botejyu-grab-grilled-char-siu-pork-egg-rice-bowl-mini",
+            "name": "Grilled Char Siu Pork Egg Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-garlic-pork-rice-bowl",
+          "name": "Garlic Pork Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 437,
+          "variant": {
+            "familyId": "variant:botejyu-grab-garlic-pork-rice-bowl-mini",
+            "name": "Garlic Pork Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-diced-teriyaki-beef-garlic-steak-rice-bowl",
+          "name": "Diced Teriyaki Beef Garlic Steak Rice Bowl",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 558,
+          "variant": {
+            "familyId": "variant:botejyu-grab-diced-teriyaki-beef-garlic-steak-rice-bowl-mini",
+            "name": "Diced Teriyaki Beef Garlic Steak Rice Bowl",
+            "label": "Portion not specified",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-bacon-egg-with-grana-padano-cheese",
+          "name": "Bacon & Egg with Grana Padano Cheese Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 489
+        },
+        {
+          "id": "botejyu-web-garlic-shrimp-egg",
+          "name": "Garlic Shrimp & Egg Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 489
+        },
+        {
+          "id": "botejyu-web-ginger-pork-egg",
+          "name": "Ginger Pork & Egg Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 397
+        },
+        {
+          "id": "botejyu-web-king-crab-egg",
+          "name": "King Crab & Egg Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 489
+        },
+        {
+          "id": "botejyu-web-original-char-siu-pork-egg",
+          "name": "Original Char Siu Pork & Egg Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 397,
+          "variant": {
+            "familyId": "variant:botejyu-web-original-char-siu-pork-egg",
+            "name": "Original Char Siu Pork & Egg Fried Rice",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-savory-chicken-rice-egg",
+          "name": "Savory Chicken Rice & Egg Fried Rice",
+          "category": "Stone-grilled fried rice",
+          "categories": [
+            "Stone-grilled fried rice"
+          ],
+          "description": "",
+          "price": 397,
+          "variant": {
+            "familyId": "variant:botejyu-web-savory-chicken-rice-egg",
+            "name": "Savory Chicken Rice & Egg Fried Rice",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-grilled-salmon-belly",
+          "name": "Grilled Salmon Belly",
+          "category": "BBQ grilled dishes",
+          "categories": [
+            "BBQ grilled dishes"
+          ],
+          "description": "",
+          "price": 368
+        },
+        {
+          "id": "botejyu-web-grilled-b-b-q-pork-hokkaido-style",
+          "name": "Grilled BBQ Pork Hokkaido Style",
+          "category": "BBQ grilled dishes",
+          "categories": [
+            "BBQ grilled dishes"
+          ],
+          "description": "",
+          "price": 397,
+          "variant": {
+            "familyId": "variant:botejyu-web-grilled-b-b-q-pork-hokkaido-style",
+            "name": "Grilled BBQ Pork Hokkaido Style",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-diced-teriyaki-beef-garlic-steak",
+          "name": "Diced Teriyaki Beef Garlic Steak",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-sukiyaki-beef",
+          "name": "Sukiyaki Beef",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 638
+        },
+        {
+          "id": "botejyu-web-teriyaki-chicken-style",
+          "name": "Teriyaki Chicken Steak Ehime Style (Regular)",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 247
+        },
+        {
+          "id": "botejyu-web-ginger-pork",
+          "name": "Ginger Pork",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 293
+        },
+        {
+          "id": "botejyu-web-garlic-shrimp",
+          "name": "Garlic Shrimp",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 535
+        },
+        {
+          "id": "botejyu-web-teppan-grilled-king-crab-with-butter",
+          "name": "Teppan Grilled King Crab With Butter",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 454
+        },
+        {
+          "id": "botejyu-web-mochi-cheese-oko",
+          "name": "Mochi & Cheese Oko",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-grab-mochi-cheese-oko-mini",
+            "name": "Mochi & Cheese Oko",
+            "label": "Portion not specified",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-pork-belly-oko",
+          "name": "Pork Belly Oko",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-grab-pork-belly-oko-mini",
+            "name": "Pork Belly Oko",
+            "label": "Portion not specified",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-premium-mix-moonlight-egg-oko",
+          "name": "Premium Mix Moonlight Egg Oko (Regular)",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 673
+        },
+        {
+          "id": "botejyu-web-seafood-mix-oko",
+          "name": "Seafood Mix Oko",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-grab-seafood-mix-oko-mini",
+            "name": "Seafood Mix Oko",
+            "label": "Portion not specified",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-shrimp-oko",
+          "name": "Shrimp Oko",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-grab-shrimp-oko-mini",
+            "name": "Shrimp Oko",
+            "label": "Portion not specified",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-web-okosoba-bacon-cheese",
+          "name": "Okosoba Bacon Cheese",
+          "category": "Okosoba",
+          "categories": [
+            "Okosoba"
+          ],
+          "description": "",
+          "price": 535
+        },
+        {
+          "id": "botejyu-okosoba-beef",
+          "name": "Beef & Spring Onion Okosoba",
+          "category": "Okosoba",
+          "categories": [
+            "Okosoba"
+          ],
+          "description": "",
+          "price": 753
+        },
+        {
+          "id": "botejyu-okosoba-pork",
+          "name": "Pork Belly Okosoba",
+          "category": "Okosoba",
+          "categories": [
+            "Okosoba"
+          ],
+          "description": "",
+          "price": 535
+        },
+        {
+          "id": "botejyu-web-seafood-mix-okosoba",
+          "name": "Seafood Mix Okosoba",
+          "category": "Okosoba",
+          "categories": [
+            "Okosoba"
+          ],
+          "description": "",
+          "price": 627
+        },
+        {
+          "id": "botejyu-web-premium-mix-okosoba",
+          "name": "Premium Mix Okosoba",
+          "category": "Okosoba",
+          "categories": [
+            "Okosoba"
+          ],
+          "description": "",
+          "price": 696
+        },
+        {
+          "id": "botejyu-web-pork-belly-yakisoba",
+          "name": "Pork Belly Yakisoba",
+          "category": "Yakisoba",
+          "categories": [
+            "Yakisoba"
+          ],
+          "description": "",
+          "price": 420,
+          "variant": {
+            "familyId": "variant:botejyu-web-pork-belly-yakisoba",
+            "name": "Pork Belly Yakisoba",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-premium-mix-moonlight-egg-yakisoba",
+          "name": "Premium Mix Moonlight Egg Yakisoba",
+          "category": "Yakisoba",
+          "categories": [
+            "Yakisoba"
+          ],
+          "description": "",
+          "price": 684
+        },
+        {
+          "id": "botejyu-web-seafood-mix-yakisoba",
+          "name": "Seafood Mix Yakisoba",
+          "category": "Yakisoba",
+          "categories": [
+            "Yakisoba"
+          ],
+          "description": "",
+          "price": 564
+        },
+        {
+          "id": "botejyu-web-sukiyaki-beef-yakisoba",
+          "name": "Sukiyaki Beef Yakisoba",
+          "category": "Yakisoba",
+          "categories": [
+            "Yakisoba"
+          ],
+          "description": "",
+          "price": 627,
+          "variant": {
+            "familyId": "variant:botejyu-web-sukiyaki-beef-yakisoba",
+            "name": "Sukiyaki Beef Yakisoba",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-web-pork-belly-omusoba",
+          "name": "Pork Belly Omusoba",
+          "category": "Omusoba",
+          "categories": [
+            "Omusoba"
+          ],
+          "description": "",
+          "price": 477
+        },
+        {
+          "id": "botejyu-web-premium-mix-omusoba",
+          "name": "Premium Mix Omusoba",
+          "category": "Omusoba",
+          "categories": [
+            "Omusoba"
+          ],
+          "description": "",
+          "price": 707
+        },
+        {
+          "id": "botejyu-web-seafood-mix-omusoba",
+          "name": "Seafood Mix Omusoba",
+          "category": "Omusoba",
+          "categories": [
+            "Omusoba"
+          ],
+          "description": "",
+          "price": 661
+        },
+        {
+          "id": "botejyu-web-shrimp-in-creamy-tomato-sauce",
+          "name": "Shrimp In Creamy Tomato Sauce",
+          "category": "JPasta",
+          "categories": [
+            "JPasta"
+          ],
+          "description": "",
+          "price": 673
+        },
+        {
+          "id": "botejyu-web-prime-beef-udon",
+          "name": "Prime Beef Udon",
+          "category": "Udon",
+          "categories": [
+            "Udon"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-rich-chicken-paitan-udon",
+          "name": "Rich Chicken Paitan Udon",
+          "category": "Udon",
+          "categories": [
+            "Udon"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-signature-tantanmen-pork-katsu-udon",
+          "name": "Signature Tantanmen Pork Katsu Udon",
+          "category": "Udon",
+          "categories": [
+            "Udon"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-zesty-citrus-infused-yuzu-salt-udon",
+          "name": "Zesty Citrus-infused Yuzu Salt Udon",
+          "category": "Udon",
+          "categories": [
+            "Udon"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-web-classic-pork-tonkotsu-udon",
+          "name": "Classic Pork Tonkotsu Udon",
+          "category": "Udon",
+          "categories": [
+            "Udon"
+          ],
+          "description": "",
+          "price": null
+        },
+        {
+          "id": "botejyu-tako-teriyaki-3",
+          "name": "Teriyaki Sauce & Mayo Takoyaki (3 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": 173,
+          "variant": {
+            "familyId": "variant:botejyu-tako-teriyaki-3",
+            "name": "Teriyaki Sauce & Mayo Takoyaki",
+            "label": "3 pcs",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-tako-teriyaki-6",
+          "name": "Teriyaki Sauce & Mayo Takoyaki (6 pcs)",
+          "category": "Takoyaki",
+          "categories": [
+            "Takoyaki"
+          ],
+          "description": "",
+          "price": null,
+          "variant": {
+            "familyId": "variant:botejyu-tako-teriyaki-3",
+            "name": "Teriyaki Sauce & Mayo Takoyaki",
+            "label": "6 pcs",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-rice-tempura",
+          "name": "Prawn Tempura Rice Bowl",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 403
+        },
+        {
+          "id": "botejyu-rice-teriyaki-mini",
+          "name": "Teriyaki Chicken Steak Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-rice-teriyaki-mini",
+            "name": "Teriyaki Chicken Steak Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-rice-teriyaki-reg",
+          "name": "Teriyaki Chicken Steak Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 403,
+          "variant": {
+            "familyId": "variant:botejyu-rice-teriyaki-mini",
+            "name": "Teriyaki Chicken Steak Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-rice-butter-mini",
+          "name": "Chicken Butter Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-rice-butter-mini",
+            "name": "Chicken Butter Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-rice-butter-reg",
+          "name": "Chicken Butter Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 403,
+          "variant": {
+            "familyId": "variant:botejyu-rice-butter-mini",
+            "name": "Chicken Butter Rice Bowl",
+            "label": "Regular",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-rice-oyako",
+          "name": "Chicken Oyako Egg Rice Bowl (Regular)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 420
+        },
+        {
+          "id": "botejyu-rice-eel",
+          "name": "Grilled Unagi Eel & Egg Rice Bowl",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 1029
+        },
+        {
+          "id": "botejyu-grab-ramen-tempura-teishoku",
+          "name": "Ramen Tempura Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-ramen-karaage-set",
+          "name": "Ramen Karaage Set",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-diced-teriyaki-beef-mini",
+          "name": "Diced Teriyaki Beef (Mini)",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 489
+        },
+        {
+          "id": "botejyu-grab-ramen-amiyaki-pork-teishoku",
+          "name": "Ramen Amiyaki Pork Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-sakura-bento-box",
+          "name": "Sakura Bento Box",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 638
+        },
+        {
+          "id": "botejyu-grab-osaka-bento-box",
+          "name": "Osaka Bento Box",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 570
+        },
+        {
+          "id": "botejyu-grab-hokkaido-bento-box",
+          "name": "Hokkaido Bento Box",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 547
+        },
+        {
+          "id": "botejyu-grab-pork-belly-oko-mini",
+          "name": "Pork Belly Oko (Mini)",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-grab-pork-belly-oko-mini",
+            "name": "Pork Belly Oko",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-hokkaido-style-grilled-pork-bbq-rice-bowl-mini",
+          "name": "Hokkaido Style Grilled Pork BBQ Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-grab-hokkaido-style-grilled-pork-bbq-rice-bowl-mini",
+            "name": "Hokkaido Style Grilled BBQ Pork Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-shrimp-tempura-popcorn",
+          "name": "Shrimp Tempura Popcorn",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 259,
+          "variant": {
+            "familyId": "variant:botejyu-grab-shrimp-tempura-popcorn",
+            "name": "Shrimp Tempura Popcorn",
+            "label": "Portion not specified",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-diced-teriyaki-beef-garlic-steak-rice-bowl-mini",
+          "name": "Diced Teriyaki Beef Garlic Steak Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 282,
+          "variant": {
+            "familyId": "variant:botejyu-grab-diced-teriyaki-beef-garlic-steak-rice-bowl-mini",
+            "name": "Diced Teriyaki Beef Garlic Steak Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-crispy-shrimp-roll-4-pcs",
+          "name": "Crispy Shrimp Roll (4 pcs)",
+          "category": "Sushi rolls",
+          "categories": [
+            "Sushi rolls"
+          ],
+          "description": "",
+          "price": 259
+        },
+        {
+          "id": "botejyu-grab-sukiyaki-beef-teishoku",
+          "name": "Sukiyaki Beef Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 719
+        },
+        {
+          "id": "botejyu-grab-ramen-chicken-teriyaki-teishoku",
+          "name": "Ramen Chicken Teriyaki Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-ramen-gyoza-teishoku",
+          "name": "Ramen Gyoza Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-ramen-takoyaki-teishoku",
+          "name": "Ramen Takoyaki Teishoku",
+          "category": "Meal sets & bento",
+          "categories": [
+            "Meal sets & bento"
+          ],
+          "description": "",
+          "price": 595
+        },
+        {
+          "id": "botejyu-grab-jumbo-crab-stick-tempura-platter-1-pc",
+          "name": "Jumbo Crab Stick Tempura Platter (1 pc)",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 155
+        },
+        {
+          "id": "botejyu-grab-teriyaki-chicken-cracker-bites-regular",
+          "name": "Teriyaki Chicken Cracker Bites (Regular)",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 190
+        },
+        {
+          "id": "botejyu-grab-shrimp-tempura-platter-3-pcs",
+          "name": "Shrimp Tempura Platter (3 pcs)",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 316
+        },
+        {
+          "id": "botejyu-grab-shrimp-nigiri-sushi-2-pcs",
+          "name": "Shrimp Nigiri Sushi (2 pcs)",
+          "category": "Sashimi",
+          "categories": [
+            "Sashimi"
+          ],
+          "description": "",
+          "price": 138
+        },
+        {
+          "id": "botejyu-grab-vegetable-kakiage-tempura",
+          "name": "Vegetable Kakiage Tempura",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 374
+        },
+        {
+          "id": "botejyu-grab-shrimp-crab-kakiage-tempura",
+          "name": "Shrimp & Crab (Kakiage) Tempura",
+          "category": "Deep-fried dishes",
+          "categories": [
+            "Deep-fried dishes"
+          ],
+          "description": "",
+          "price": 673
+        },
+        {
+          "id": "botejyu-grab-shrimp-oko-mini",
+          "name": "Shrimp Oko (Mini)",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 236,
+          "variant": {
+            "familyId": "variant:botejyu-grab-shrimp-oko-mini",
+            "name": "Shrimp Oko",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-classic-pork-belly-tonpei",
+          "name": "Classic Pork Belly Tonpei",
+          "category": "Tonpei",
+          "categories": [
+            "Tonpei"
+          ],
+          "description": "",
+          "price": 380
+        },
+        {
+          "id": "botejyu-grab-duo-flavor",
+          "name": "Duo Flavor",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 397
+        },
+        {
+          "id": "botejyu-grab-seafood-mix-oko-mini",
+          "name": "Seafood Mix Oko (Mini)",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 420,
+          "variant": {
+            "familyId": "variant:botejyu-grab-seafood-mix-oko-mini",
+            "name": "Seafood Mix Oko",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-mochi-cheese-oko-mini",
+          "name": "Mochi & Cheese Oko (Mini)",
+          "category": "Okonomiyaki",
+          "categories": [
+            "Okonomiyaki"
+          ],
+          "description": "",
+          "price": 293,
+          "variant": {
+            "familyId": "variant:botejyu-grab-mochi-cheese-oko-mini",
+            "name": "Mochi & Cheese Oko",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-kimchi",
+          "name": "Kimchi",
+          "category": "Rice & soup",
+          "categories": [
+            "Rice & soup"
+          ],
+          "description": "",
+          "price": 92
+        },
+        {
+          "id": "botejyu-grab-japanese-brown-sugar-cookie-bites",
+          "name": "Japanese Brown Sugar Cookie Bites",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 127
+        },
+        {
+          "id": "botejyu-grab-warabimochi",
+          "name": "Warabimochi",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 201
+        },
+        {
+          "id": "botejyu-grab-sukiyaki-beef-osaka-style",
+          "name": "Sukiyaki Beef (Osaka Style)",
+          "category": "Teppan dishes",
+          "categories": [
+            "Teppan dishes"
+          ],
+          "description": "",
+          "price": 385
+        },
+        {
+          "id": "botejyu-grab-sweet-potato-delights-golden-glaze-sauce",
+          "name": "Sweet Potato Delights (Golden Glaze Sauce)",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 161,
+          "variant": {
+            "familyId": "variant:botejyu-grab-sweet-potato-delights-golden-glaze-sauce",
+            "name": "Sweet Potato Delights",
+            "label": "Golden Glaze Sauce",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-sweet-potato-delights-rich-smooth-caramel-drizzle",
+          "name": "Sweet Potato Delights (Rich Smooth Caramel Drizzle)",
+          "category": "Desserts",
+          "categories": [
+            "Desserts"
+          ],
+          "description": "",
+          "price": 236,
+          "variant": {
+            "familyId": "variant:botejyu-grab-sweet-potato-delights-golden-glaze-sauce",
+            "name": "Sweet Potato Delights",
+            "label": "Rich Smooth Caramel Drizzle",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-coke-in-can",
+          "name": "Coke in Can",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 144
+        },
+        {
+          "id": "botejyu-grab-coke-zero-in-can",
+          "name": "Coke Zero in Can",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 144
+        },
+        {
+          "id": "botejyu-grab-sprite-in-can",
+          "name": "Sprite in Can",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 132
+        },
+        {
+          "id": "botejyu-grab-a-w-in-can",
+          "name": "A&W in Can",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 132
+        },
+        {
+          "id": "botejyu-grab-royal-in-can",
+          "name": "Royal in Can",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 132
+        },
+        {
+          "id": "botejyu-grab-iced-tea",
+          "name": "Iced Tea",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 127
+        },
+        {
+          "id": "botejyu-grab-bottled-water",
+          "name": "Bottled Water",
+          "category": "Beverages",
+          "categories": [
+            "Beverages"
+          ],
+          "description": "",
+          "price": 69
+        },
+        {
+          "id": "botejyu-grab-botekara-all-star-party-trays",
+          "name": "Botekara All-Star (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1179,
+          "variant": {
+            "familyId": "variant:botejyu-web-botekara-allstar",
+            "name": "Botekara Allstar",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-diced-beef-garlic-steak-party-trays",
+          "name": "Diced Beef Garlic Steak (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 2559
+        },
+        {
+          "id": "botejyu-grab-golden-shrimp-tempura-party-trays",
+          "name": "Golden Shrimp Tempura (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1199
+        },
+        {
+          "id": "botejyu-grab-grilled-bbq-pork-hokkaido-style-party-trays",
+          "name": "Grilled BBQ Pork Hokkaido Style (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 2079,
+          "variant": {
+            "familyId": "variant:botejyu-web-grilled-b-b-q-pork-hokkaido-style",
+            "name": "Grilled BBQ Pork Hokkaido Style",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-original-charsiu-pork-and-egg-fried-rice-party-trays",
+          "name": "Original Charsiu Pork and Egg Fried Rice (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1089,
+          "variant": {
+            "familyId": "variant:botejyu-web-original-char-siu-pork-egg",
+            "name": "Original Char Siu Pork & Egg Fried Rice",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-samurai-sausage-party-trays",
+          "name": "Samurai Sausage (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1159,
+          "variant": {
+            "familyId": "variant:botejyu-web-samurai-sausage",
+            "name": "Samurai Sausage",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-savory-chicken-and-egg-fried-rice-party-trays",
+          "name": "Savory Chicken and Egg Fried Rice (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1089,
+          "variant": {
+            "familyId": "variant:botejyu-web-savory-chicken-rice-egg",
+            "name": "Savory Chicken Rice & Egg Fried Rice",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-shrimp-tempura-popcorn-party-trays",
+          "name": "Shrimp Tempura Popcorn (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1469,
+          "variant": {
+            "familyId": "variant:botejyu-grab-shrimp-tempura-popcorn",
+            "name": "Shrimp Tempura Popcorn",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-spam-omusubi-party-trays",
+          "name": "Spam Omusubi (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1699,
+          "variant": {
+            "familyId": "variant:botejyu-web-spam-omusubi",
+            "name": "Spam Omusubi",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-steamed-rice-party-trays",
+          "name": "Steamed Rice (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 899,
+          "variant": {
+            "familyId": "variant:botejyu-rice",
+            "name": "Japanese White Rice",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-assorted-sushi-and-premium-nigiri-party-trays",
+          "name": "Assorted Sushi and Premium Nigiri (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1359
+        },
+        {
+          "id": "botejyu-grab-botejyu-special-salad-party-trays",
+          "name": "Botejyu Special Salad (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1399,
+          "variant": {
+            "familyId": "variant:botejyu-salad-special-reg",
+            "name": "Botejyu Special Salad",
+            "label": "Party tray",
+            "order": 2
+          }
+        },
+        {
+          "id": "botejyu-grab-fried-prawn-party-trays",
+          "name": "Fried Prawn (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1399,
+          "variant": {
+            "familyId": "variant:botejyu-web-fried-prawn-platter",
+            "name": "Fried Prawn Platter",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-pork-belly-yakisoba-fried-noodles-party-trays",
+          "name": "Pork Belly Yakisoba Fried Noodles (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1249,
+          "variant": {
+            "familyId": "variant:botejyu-web-pork-belly-yakisoba",
+            "name": "Pork Belly Yakisoba",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-sukiyaki-beef-yakisoba-fried-noodles-party-trays",
+          "name": "Sukiyaki Beef Yakisoba Fried Noodles (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1799,
+          "variant": {
+            "familyId": "variant:botejyu-web-sukiyaki-beef-yakisoba",
+            "name": "Sukiyaki Beef Yakisoba",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-teppan-grilled-pork-gyoza-party-trays",
+          "name": "Teppan Grilled Pork Gyoza (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 779,
+          "variant": {
+            "familyId": "variant:botejyu-web-teppan-grilled-pork-gyoza",
+            "name": "Teppan Grilled Pork Gyoza",
+            "label": "Party tray",
+            "order": 1
+          }
+        },
+        {
+          "id": "botejyu-grab-teriyaki-chicken-salad-party-trays",
+          "name": "Teriyaki Chicken Salad (Party Trays)",
+          "category": "Party trays",
+          "categories": [
+            "Party trays"
+          ],
+          "description": "",
+          "price": 1699,
+          "variant": {
+            "familyId": "variant:botejyu-salad-teriyaki-reg",
+            "name": "Chicken Teriyaki Salad",
+            "label": "Party tray",
+            "order": 2
+          }
+        },
+        {
+          "id": "botejyu-grab-garlic-pork-rice-bowl-mini",
+          "name": "Garlic Pork Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-grab-garlic-pork-rice-bowl-mini",
+            "name": "Garlic Pork Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-grilled-char-siu-pork-egg-rice-bowl-mini",
+          "name": "Grilled Char Siu Pork Egg Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-grab-grilled-char-siu-pork-egg-rice-bowl-mini",
+            "name": "Grilled Char Siu Pork Egg Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        },
+        {
+          "id": "botejyu-grab-ginger-pork-rice-bowl-mini",
+          "name": "Ginger Pork Rice Bowl (Mini)",
+          "category": "Rice bowls",
+          "categories": [
+            "Rice bowls"
+          ],
+          "description": "",
+          "price": 224,
+          "variant": {
+            "familyId": "variant:botejyu-grab-ginger-pork-rice-bowl-mini",
+            "name": "Ginger Pork Rice Bowl",
+            "label": "Mini",
+            "order": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "communal-lipa-town-center",
+      "name": "Communal by Variables",
+      "cuisine": "Coffee & brunch",
+      "location": "Lipa Town Center",
+      "color": "#E1E6D5",
+      "menuSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+        "checkedOn": "2026-12-24"
+      },
+      "priceSource": {
+        "url": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+        "checkedOn": "2026-12-24",
+        "label": "GrabFood delivery prices"
+      },
+      "menu": [
+        {
+          "id": "communal-philly-cheesesteak",
+          "name": "Philly Cheesesteak",
+          "category": "Sandwich",
+          "description": "Beef sirloin, bell peppers, caramelized onion and cheese sauce.",
+          "price": 400
+        },
+        {
+          "id": "communal-asian-chicken-bun",
+          "name": "Asian Chicken Bun",
+          "category": "Sandwich",
+          "description": "Crispy chicken with Indo-Japanese sauce and fries.",
+          "price": 345
+        },
+        {
+          "id": "communal-potato-madness",
+          "name": "Potato Madness",
+          "category": "All Day Brunch",
+          "description": "Herbed potatoes, sausage, tomatoes, eggs and sourdough.",
+          "price": 390
+        },
+        {
+          "id": "communal-aussie-omelette",
+          "name": "Aussie Omelette",
+          "category": "All Day Brunch",
+          "description": "Vegetable and cheese omelette, waffles, bacon and fruit.",
+          "price": 370
+        },
+        {
+          "id": "communal-barista-s-breakfast",
+          "name": "Barista's Breakfast",
+          "category": "All Day Brunch",
+          "description": "Hungarian sausage, beans, bacon, waffle and eggs.",
+          "price": 420
+        },
+        {
+          "id": "communal-french-toast",
+          "name": "French Toast",
+          "category": "Dessert Toast",
+          "description": "White bread with cinnamon custard.",
+          "price": 230
+        },
+        {
+          "id": "communal-banana-pb-j",
+          "name": "Banana PB & J",
+          "category": "Dessert Toast",
+          "description": "French toast with banana, peanut butter and strawberry purée.",
+          "price": 340
+        },
+        {
+          "id": "communal-pork-chop-grandmere",
+          "name": "Pork Chop Grandmere",
+          "category": "Rice Meals",
+          "description": "Pan-seared pork chop, gravy, potatoes and rice.",
+          "price": 360
+        },
+        {
+          "id": "communal-beef-mushroom-stir-fry",
+          "name": "Beef & Mushroom Stir-fry",
+          "category": "Rice Meals",
+          "description": "Beef and mushrooms with adobo rice and poached egg.",
+          "price": 390
+        },
+        {
+          "id": "communal-kecap-chicken",
+          "name": "Kecap Chicken",
+          "category": "Rice Meals",
+          "description": "Kecap manis-marinated chicken, garlic rice and fried egg.",
+          "price": 390
+        },
+        {
+          "id": "communal-salted-egg-shrimp-pasta-cream-based",
+          "name": "Salted Egg Shrimp Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Creamy shrimp pasta with salted egg yolk.",
+          "price": 425
+        },
+        {
+          "id": "communal-chicken-bacon-pasta-cream-based",
+          "name": "Chicken & Bacon Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Cream-based pasta with chicken and bacon.",
+          "price": 395
+        },
+        {
+          "id": "communal-cajun-chicken-pasta-cream-based",
+          "name": "Cajun Chicken Pasta (cream-based)",
+          "category": "Pasta",
+          "description": "Cream-based pasta with Cajun chicken.",
+          "price": 410
+        },
+        {
+          "id": "communal-americano",
+          "name": "Americano",
+          "category": "Classics (Unsweetened)",
+          "description": "Espresso and water.",
+          "price": 150
+        },
+        {
+          "id": "communal-latte",
+          "name": "Latte",
+          "category": "Classics (Unsweetened)",
+          "description": "",
+          "price": 190
+        },
+        {
+          "id": "communal-dark-mocha-flavored",
+          "name": "Dark Mocha Flavored",
+          "category": "Flavored",
+          "description": "Dark mocha.",
+          "price": 215
+        },
+        {
+          "id": "communal-caramel-flavored",
+          "name": "Caramel Flavored",
+          "category": "Flavored",
+          "description": "Caramel-flavored coffee.",
+          "price": 215
+        },
+        {
+          "id": "communal-shoyu-caramel",
+          "name": "Shoyu Caramel",
+          "category": "Signature Latte",
+          "description": "Caramel latte with shoyu.",
+          "price": 220
+        },
+        {
+          "id": "communal-french-toast-latte",
+          "name": "French Toast Latte",
+          "category": "Signature Latte",
+          "description": "Cinnamon latte.",
+          "price": 220
+        },
+        {
+          "id": "communal-kettle-korn-kape",
+          "name": "Kettle Korn Kape",
+          "category": "Signature Latte",
+          "description": "Caramelized popcorn-inspired coffee.",
+          "price": 220
+        },
+        {
+          "id": "communal-kinako-dark-mocha",
+          "name": "Kinako Dark Mocha",
+          "category": "Craft Mochas",
+          "description": "Dark chocolate and toasted soybean.",
+          "price": 240
+        },
+        {
+          "id": "communal-spiced-dark-mocha",
+          "name": "Spiced Dark Mocha",
+          "category": "Craft Mochas",
+          "description": "Dark chocolate, nutmeg, ginger and cinnamon.",
+          "price": 240
+        },
+        {
+          "id": "communal-pandan-white-mocha",
+          "name": "Pandan White Mocha",
+          "category": "Craft Mochas",
+          "description": "Pandan-infused white chocolate. Not currently orderable on Grab; confirm with server.",
+          "price": 240
+        },
+        {
+          "id": "communal-chocolate",
+          "name": "Chocolate",
+          "category": "Non Coffee",
+          "description": "Made with 62% dark chocolate.",
+          "price": 200
+        },
+        {
+          "id": "communal-strawberry-cream",
+          "name": "Strawberry Cream",
+          "category": "Non Coffee",
+          "description": "Iced strawberry compote and milk.",
+          "price": 200
+        },
+        {
+          "id": "communal-blueberry-cream",
+          "name": "Blueberry Cream",
+          "category": "Non Coffee",
+          "description": "Iced blueberry compote and milk.",
+          "price": 200
+        },
+        {
+          "id": "communal-apple-bottom-jeans",
+          "name": "Apple Bottom Jeans",
+          "category": "Signature Mocktails",
+          "description": "Green apple, lemon, apple juice and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-pamela-one",
+          "name": "Pamela One",
+          "category": "Signature Mocktails",
+          "description": "Pomelo, grapefruit, calamansi and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-bouquet-sour",
+          "name": "Bouquet Sour",
+          "category": "Signature Mocktails",
+          "description": "Rose, butterfly pea tea, lemon and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-lycherry-fizz",
+          "name": "Lycherry Fizz",
+          "category": "Signature Mocktails",
+          "description": "Lychee, cherry, lemon and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-fizzy-morning",
+          "name": "Fizzy Morning",
+          "category": "Signature Mocktails",
+          "description": "Passionfruit, orange-pineapple and soda water.",
+          "price": 215
+        },
+        {
+          "id": "communal-very-berry",
+          "name": "Very Berry",
+          "category": "Iced Tea Creations",
+          "description": "Berry iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-blueberries-mint",
+          "name": "Blueberries & Mint",
+          "category": "Iced Tea Creations",
+          "description": "Blueberry and mint iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-peach-lychee",
+          "name": "Peach & Lychee",
+          "category": "Iced Tea Creations",
+          "description": "Peach and lychee iced tea.",
+          "price": 190
+        },
+        {
+          "id": "communal-red-berries",
+          "name": "Red Berries",
+          "category": "Hot Tea",
+          "description": "Berry tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-peppermint",
+          "name": "Peppermint",
+          "category": "Hot Tea",
+          "description": "Peppermint tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-lemon-ginger",
+          "name": "Lemon & Ginger",
+          "category": "Hot Tea",
+          "description": "Lemon and ginger tea.",
+          "price": 150
+        },
+        {
+          "id": "communal-matcha-latte-unsweetened",
+          "name": "Matcha Latte (Unsweetened)",
+          "category": "Matcha Series",
+          "description": "Unsweetened matcha latte.",
+          "price": 200
+        },
+        {
+          "id": "communal-dulce-matcha",
+          "name": "Dulce Matcha",
+          "category": "Matcha Series",
+          "description": "Creamy matcha.",
+          "price": 240
+        },
+        {
+          "id": "communal-maple-oat-matcha",
+          "name": "Maple Oat Matcha",
+          "category": "Matcha Series",
+          "description": "Matcha, oat milk and maple.",
+          "price": 290
+        },
+        {
+          "id": "communal-dirty-matcha",
+          "name": "Dirty Matcha",
+          "category": "Matcha Series",
+          "description": "Matcha latte with double espresso.",
+          "price": 270
+        },
+        {
+          "id": "communal-add-shot",
+          "name": "Add Shot",
+          "category": "Extras",
+          "description": "Additional espresso shot.",
+          "price": 75
+        },
+        {
+          "id": "communal-salmon-salad-nicoise",
+          "name": "Salmon Salad Nicoise",
+          "category": "Salad",
+          "description": "Salmon, greens, potatoes, eggs, beans, tomatoes, anchovy, olives and vinaigrette. Not currently orderable on Grab; confirm with server.",
+          "price": 425
+        },
+        {
+          "id": "communal-salad-lokal",
+          "name": "Salad Lokal",
+          "category": "Salad",
+          "description": "Greens, green and ripe mangoes, salted egg dressing. Not currently orderable on Grab; confirm with server.",
+          "price": 340
+        },
+        {
+          "id": "communal-berry-walnut-salad",
+          "name": "Berry Walnut Salad",
+          "category": "Salad",
+          "description": "Greens, strawberries, cranberries, walnuts, feta and strawberry vinaigrette. Not currently orderable on Grab; confirm with server.",
+          "price": 415
+        }
+      ]
+    }
+  ],
+  "photos": {
+    "botejyu-ramen-tonkotsu": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073007494550050/photo/menueditor_item_7decc9d313c746fd84f35a382fe5b64f_1787921702227698641.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-teriyaki-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008201615190/photo/menueditor_item_27b4ec3f339a4717801cd055161d2f1f_1787902812185401675.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-tender-pork-katsu-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008263742594/photo/menueditor_item_9ca923968ba74b78a634368f9858f1f7_1787901184527878446.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-hokkaido-style-grilled-bbq-pork-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082803385253253/photo/menueditor_item_ba3dd36478e64714b1b0cbbcda3ed1f0_1787903707967526314.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-tempura-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111423069351/photo/menueditor_item_452abc6b79364a58820ea4a563f09d0a_1787904636106900461.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-karaage-set": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111431320325/photo/menueditor_item_c667c0f3b5c747faa1d48d1a2271ffc8_1788752110693685303.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-diced-teriyaki-beef-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090409042516437/photo/menueditor_item_61067d5e382247cf905fbaad14b4d84e_1788750372892756298.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-amiyaki-pork-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111451052759/photo/menueditor_item_4c2e22838829443ea33d55cd35d7c96d_1787904288155245532.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sakura-bento-box": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008334362357/photo/menueditor_item_dfe2eedcbbf341ec813ef6e174e3f8b0_1787901209851287178.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-bbq": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008425192192/photo/menueditor_item_b041dbe740154f6dbbc7fc0848eb58fe_1788752075417813180.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-osaka-bento-box": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008344577688/photo/menueditor_item_379500fa27344ad8b645793485d47be4_1788752030501404684.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-original-char-siu-pork-egg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033047300576/photo/menueditor_item_fd513da843ad46b891926558b64e6f3f_1788497386023936996.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-all-star-takoyaki": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082805282863419/photo/menueditor_item_aae8c90226ee4b4685e482a2ce62be1e_1787900311111178314.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-chicken-paitan-ramen": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033044125466/photo/menueditor_item_3446903366ed412a972d2a150d0bf07d_1787920774866835196.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-hokkaido-bento-box": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008350664637/photo/menueditor_item_bd664c5433b340c99e99d4b863022254_1787901122581357094.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-seafood-mix-yakisoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008580921881/photo/menueditor_item_3fbef5f59a6e408587ee555cd2e972f7_1788752001042801501.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-tako-original-3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082805292672284/photo/menueditor_item_0f8e57bf716241cba1067b1ecf149f95_1787920170611446753.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-spam-omusubi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073009452143348/photo/menueditor_item_00bb10a6848f46dd8f39d49ae06afc49_1787920207022880157.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-california-roll": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073009474838104/photo/menueditor_item_a57a45ae1c184a898e8b91f3e624c10a_1787920270121094681.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-butter-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20241005071712225860/photo/menueditor_item_0645a33348c7493ab7a20bb6c956750b_1787920249641419560.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-pork-belly-oko-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073009133493031/photo/menueditor_item_17c9fcf978bd4c7a805de4cbcd4a3d5e_1787920308786684768.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-hokkaido-style-grilled-pork-bbq-rice-bowl-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20241005071712329269/photo/menueditor_item_bd01edd376b04920bd2393f40a2cce04_1787920325680060327.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-tempura-popcorn": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073009391417590/photo/menueditor_item_57cdcb6c3a7640ad9a2bbd9e592b8c44_1785404340937264578.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-diced-teriyaki-beef-garlic-steak-rice-bowl-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20241005071712258215/photo/menueditor_item_27850ce2256b408fa00f9c977d4c2bf1_1787920605748539868.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-salad-special-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082805365166084/photo/menueditor_item_cbe97895e620467c8fa76d18ea2e039d_1787920368478833566.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-crispy-shrimp-roll-4-pcs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073009472945317/photo/menueditor_item_0c386645c2834c058d8ee66eb0a2f616_1787920387136500045.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-teppan-grilled-pork-gyoza": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082805343343664/photo/menueditor_item_7bb55acdc5a14ef38b162109da9ad90e_1787920345566778839.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-tempura": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008260128728/photo/menueditor_item_e9693ab7c2b2457eb75359a1ad30dda0_1787902893094794130.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-butter-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082803474730718/photo/menueditor_item_bc0e678e4ae545aa8757bf990212819f_1787903728273546525.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-ginger-pork-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082805472520252/photo/menueditor_item_531a3951133c4fcda655fc8edba3c68f_1787903501215768560.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-oyako": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082803390979615/photo/menueditor_item_75d61a591d854084b6dacc1b4d5319e1_1787903643843532502.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-grilled-char-siu-pork-egg-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008222898230/photo/menueditor_item_2996ad47c1e64d089e7b2d60ab51ceea_1787903762351701567.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-savory-chicken-rice-egg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033044185482/photo/menueditor_item_15283fc9aa4544f5bfbcff28c5437218_1787903157862767277.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-garlic-shrimp-egg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033049316464/photo/menueditor_item_02f533def01040f78e5686f5dd5de1e9_1787901758507367444.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-king-crab-egg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033047154113/photo/menueditor_item_6492c6a947a747fe88beff60605a497e_1787901786607652467.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-diced-teriyaki-beef-garlic-steak-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008243394010/photo/menueditor_item_f2695d6746e941aca83967ca11079755_1787901416850200236.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sukiyaki-beef-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082803352492657/photo/menueditor_item_0dc42dbf90ff4f1f8ecf881d40a10224_1787901390995556082.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-teriyaki-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20241005071712274812/photo/menueditor_item_a698cd7ec31548d7a11657117a527581_1787902239631107087.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-eel": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082804054534003/photo/menueditor_item_606d66b3934140a18d4dbdee5808696f_1787902767231505006.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-garlic-pork-rice-bowl": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082803375253503/photo/menueditor_item_8f78c59c72d141249711b5f942a38714_1787903602699158764.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-bacon-egg-with-grana-padano-cheese": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033041031872/photo/menueditor_item_8b8f5c5a79ae4ef5b96d2eca9d27983b_1787901978637191622.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-spicy-bbq": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008432590412/photo/menueditor_item_1dfb0a3570ae40a685b67f6c3c385627_1787921851741002150.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-miso": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008440114502/photo/menueditor_item_776297dc580c41ea880f2920059bad24_1787921657107487349.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-miso-bbq": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008454555415/photo/menueditor_item_4f974c15dde84d5daca26bc8f9e39399_1787921678217670786.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-spicy-miso": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033050196497/photo/menueditor_item_7323d1332f7f46efa523dfbb25254dff_1787921815023056622.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-ramen-spicy-miso-bbq": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026073008462554748/photo/menueditor_item_7007fb7e59f143c9a40ed6c2a2e38623_1787921834515328316.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-luxury-pork-tonkotsu-ramen": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033043028824/photo/menueditor_item_e57087957c494e2f8f8511f1848400e6_1787921616136835427.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-chicken-paitan-ramen-with-aromatic-sake-steamed-chicken-thighs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806172390484/photo/menueditor_item_c235a027bd904fd3bffd7fd22a1935df_1787904873907854180.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-chicken-teriyaki-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111442902929/photo/menueditor_item_21b65413632b4ce0a42b0044e8a2412c_1787904408657388282.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-chicken-paitan-ramen-stewed-minced-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033051289792/photo/menueditor_item_7dfc0c0724a9429eacd38971f1ce7033_1787921592809430235.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-gyoza-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111413100356/photo/menueditor_item_226fc66fc2184d1a9fb61c95c758acc8_1787904579590631642.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-ramen-takoyaki-teishoku": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025073111435035614/photo/menueditor_item_9851c1708179422da42e8f7ab35fed18_1787904598027990630.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-botekara-soysauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806334517256/photo/menueditor_item_0619433b583f44659151aa06a297da17_1788752217418215931.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-botekara-garlic": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806333646226/photo/menueditor_item_098e28a3199a45af800c83a05c980b87_1788752238861331413.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-crabstick-nigiri-sushi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806332863502/photo/menueditor_item_1ef3f37e87d74abaaf5cf188e9082ea4_1788752257751718725.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-prawn-tempura-onigiri": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806330185015/photo/menueditor_item_9d54464c46d348f88865f05b9ce05a9f_1788752309047601224.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-spicy-dynamite-crabstick-onigiri": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806325017718/photo/menueditor_item_b770d003bc01473ba5ec66f7fadaa9f5_1788752336249584009.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-jumbo-crab-stick-tempura-platter-1-pc": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806321304692/photo/menueditor_item_00f3bdb3edb4498787969e5e94529ebb_1788752440179862540.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-tako-teriyaki-3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806320211700/photo/menueditor_item_a6b31881a23c454797a6b6923e2567e2_1788118546676652970.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-tako-umami-3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806314259804/photo/menueditor_item_f426737ffda049978da3ee71bdc3b62f_1788118564133330799.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-teriyaki-chicken-cracker-bites-regular": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806305103967/photo/menueditor_item_61d358015b74487a8fc1162793ea4b93_1788752521114583105.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-tempura-platter-3-pcs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806293131033/photo/menueditor_item_302ec9397ac34ab1ba0a6c00f5691412_1788752647813076372.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-shogun-roll": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806290745661/photo/menueditor_item_beb50adac7e1425ab1de076f3f7f28ed_1788118931124303952.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-tako-bacon-3": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806311597816/photo/menueditor_item_d4248925905b42b581c67a68b1f3567d_1788752605885455692.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-pressed-unagi-sushi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806281335133/photo/menueditor_item_934a86b21ab64c22b1a557160b648cec_1788752625941029359.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-tamagoyaki-nigiri-sushi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806331579961/photo/menueditor_item_d0655c9c83de43b299716de2d6dcdbde_1788752283342157314.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-sweet-and-tangy-chicken-soboro-onigiri": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806323845663/photo/menueditor_item_c955bb0bcaf046978f5ee60688814897_1788752367492789594.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-nigiri-sushi-2-pcs": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806322519083/photo/menueditor_item_2326cac867c54593aaf7b99161812390_1788752407603065404.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-vegetable-kakiage-tempura": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806284106405/photo/menueditor_item_2b0a33cc4a7441b4a2b91bf410aac4fd_1788752587866196552.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-crab-kakiage-tempura": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806282639019/photo/menueditor_item_649747cf4c1b47adbd2ae6335ef0b764_1788752559939935893.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-teriyaki-chicken-style": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090102023975709/photo/menueditor_item_e012fe94a0e647469d37ac636b288374_1788749431060943230.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-ginger-pork": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115114856200/photo/menueditor_item_dc21a99788694cb7bd1bc28c97479294_1788749462452312887.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-grilled-salmon-belly": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115121031184/photo/menueditor_item_d5e23b8756be4de2ab38a0f6b6e80168_1788750078656783988.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-grilled-b-b-q-pork-hokkaido-style": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115124403680/photo/menueditor_item_bea781a256a54e1daaab49c62c93f66d_1788750117608924845.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-samurai-sausage": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115132529221/photo/menueditor_item_a806091ec05e452bb35384811f7548c8_1788750169859271921.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-teppan-grilled-king-crab-with-butter": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115135665140/photo/menueditor_item_b16efa07e86c4f49872ac3f716085c40_1788750246079612014.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-sukiyaki-beef": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115144166851/photo/menueditor_item_f58e4cd720d844d59774076466c2a0d1_1788750442808799196.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-garlic-shrimp": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026090115143268460/photo/menueditor_item_de6d69139ca14a98bc5af61f13288ad7_1788750415454599783.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-oko-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806450545120/photo/menueditor_item_d14e68d9f4104929a6b8b8ae6d05a906_1788750684680152967.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-classic-pork-belly-tonpei": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806444132281/photo/menueditor_item_9f3a01264bbc417499be763470a13c2a_1788750843559808168.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-duo-flavor": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806443007442/photo/menueditor_item_6f0f0a227bf54088a6f550a9b6f878dc_1788750891409745720.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-seafood-mix-oko-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806440833116/photo/menueditor_item_c5bc13ba5f8b4b61bb657c3a25017413_1788750959931439983.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-pork-belly-omusoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806435538937/photo/menueditor_item_2a4aa7880074480eb46a3a0151d64ca2_1788750991097657430.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-cheesy-pork-belly-tonpei": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806433712642/photo/menueditor_item_19b3de5b817c45ecb9b4f6c9b3414030_1788751190396792032.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-mixed-tonpei": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806432684076/photo/menueditor_item_7a267e352abf4db2a3f93911bd475658_1788751213564250399.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-okosoba-pork": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806431622882/photo/menueditor_item_a62e19e7ac1c4769a12f7f309bdb75a9_1788751233699981974.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-seafood-mix-okosoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806422438454/photo/menueditor_item_2d5449c2162c433cb15401a6a80a2e06_1788751445635961540.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-seafood-mix-omusoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806421373509/photo/menueditor_item_af34d5bd0b6148468115817c339e5d14_1788751472372091289.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-premium-mix-moonlight-egg-yakisoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806413554099/photo/menueditor_item_aee19931640547249684f5f3a5853720_1788751496124358562.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-premium-mix-moonlight-egg-oko": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806415138971/photo/menueditor_item_b973f2f61b7941738182dad85dece0ea_1788751526593592515.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-premium-mix-okosoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806412485407/photo/menueditor_item_a89a721ba2064e2e9553a515933762a4_1788751550902655853.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-premium-mix-omusoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806411167950/photo/menueditor_item_de6026399974418dba8e395cb3cf8483_1788751573657217987.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-mochi-cheese-oko-mini": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806445358922/photo/menueditor_item_6ec141dfe5fa46279438ee7888af1a11_1788750706580882947.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-pork-belly-yakisoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806441887504/photo/menueditor_item_a8e3f85f08bd4283ae5871c7cda2db4e_1788750928110193017.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-okosoba-bacon-cheese": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806430427974/photo/menueditor_item_2251166e58034488a7bdc20cfbcf6387_1788751342483452485.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-sukiyaki-beef-yakisoba": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806423810357/photo/menueditor_item_12f9a6d0fbcf4c00942d6d3748809254_1788751393410009118.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-okosoba-beef": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806405778083/photo/menueditor_item_7ff661e75e9c4271b9ee81c4f83012f6_1788751594437279115.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-miso-soup": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806402009297/photo/menueditor_item_df35cb1ed4594f46b07fa26e30fa86be_1788751695452534733.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-kimchi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806400277877/photo/menueditor_item_5fa06f78f94b42da86fad5f4b2e318a7_1788751712712710679.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806395104536/photo/menueditor_item_33722cd2c9bf4eb580935e37fcfe01b3_1788751739260598664.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-japanese-brown-sugar-cookie-bites": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806394257200/photo/menueditor_item_c7adda8f553a4c3cb0d997e30724ba12_1788751790543663138.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-rice-set": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806392101093/photo/menueditor_item_11ba84cbecea47eeb816f57b1fa66984_1788751758941641052.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-edamame-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806393247841/photo/menueditor_item_7dcfbe6879514ae2910a41beb670cce9_1788751829937493202.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-salad-wakame-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806385544167/photo/menueditor_item_14afbe52f1014fa9a07ebba88e8cc220_1788751884184705655.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-warabimochi": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806384318037/photo/menueditor_item_797b062981904213a8842da86c6291b0_1788751852387690295.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-web-aromatic-sake-steamed-chicken": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806380296441/photo/menueditor_item_bfa7732802cc4596a060eddf19ca74a8_1788751635734649088.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sukiyaki-beef-osaka-style": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806371482771/photo/menueditor_item_c85656bf530847d897d44564fe61b2f4_1788751677198420501.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sweet-potato-delights-golden-glaze-sauce": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806391179673/photo/menueditor_item_df009a15b89b44e6899c9c9c7cd03c00_1788751909351299673.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sweet-potato-delights-rich-smooth-caramel-drizzle": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806382386916/photo/menueditor_item_3117db8cd71a461aade64c7da4fee4c7_1788751926013573140.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-salad-teriyaki-reg": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2026082806373640920/photo/menueditor_item_d507598bb15b4ef88fdb3d57ee75f4f2_1788751658688357757.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-coke-in-can": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033045026248/photo/menueditor_item_930b423388f0494d80cc0b66af0d47e6_1755394658895333670.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-coke-zero-in-can": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025081701383234188/photo/menueditor_item_07b559de068f4d48bd31ac04edfc6349_1755394692836997399.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sprite-in-can": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025081701390090016/photo/menueditor_item_85a7ce55410143bb96f65a796a58f5e5_1755394725243723371.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-a-w-in-can": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025081701402128441/photo/menueditor_item_026f13759b3043ae9380583fc4d8cbb6_1755394785384794117.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-royal-in-can": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2025081701393022220/photo/menueditor_item_5f08171affee45a2bafbb59972c48a28_1755394755502126638.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-iced-tea": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033027135644/photo/menueditor_item_581687c5d50642e0891fe7330e04b2dd_1728040236140711631.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-bottled-water": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240827033032097940/photo/menueditor_item_65093038bc6a4c93b4085a092058c3a2_1728040255201304473.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-botekara-all-star-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013420636681/photo/menueditor_item_9f162d761a1c4644b39e11bd16889f09_1733838115341247540.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-diced-beef-garlic-steak-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013371657150/photo/menueditor_item_73cfeb4372b04121819acb42fc63b3a9_1733837823925394509.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-golden-shrimp-tempura-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013425014579/photo/menueditor_item_a177435145c84bcfaf608071365b201b_1733838156776217924.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-grilled-bbq-pork-hokkaido-style-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013334666555/photo/menueditor_item_f6ed8cd28b854d1891c9c93597f4cceb_1733837613428455849.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-original-charsiu-pork-and-egg-fried-rice-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013311685596/photo/menueditor_item_3f10911a35374cf1beadca8a8c1a27f5_1733837464276260562.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-samurai-sausage-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013363027710/photo/menueditor_item_e041e28b61814982975f7f486939b5ff_1733837773117549267.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-savory-chicken-and-egg-fried-rice-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013301556531/photo/menueditor_item_2999e0cb40af4d7eabfa4a97fd9cfb51_1733837401861259468.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-shrimp-tempura-popcorn-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013402492060/photo/menueditor_item_9168333e6cb44807bb9a51b157429c74_1733838013994839972.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-spam-omusubi-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013380595764/photo/menueditor_item_fa9429abdddc45f197b9c67d5559f538_1733837874309256616.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-steamed-rice-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013325592356/photo/menueditor_item_7329364bc1dd4fdeba5eeb492952bbe2_1733837563733231341.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-assorted-sushi-and-premium-nigiri-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013271145027/photo/menueditor_item_bbe370e4268e4b4b8420692ba4ebe49b_1733837217958964673.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-botejyu-special-salad-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013244071175/photo/menueditor_item_7658090a171c492c86a0edead65070e8_1733837068008927758.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-fried-prawn-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013412694716/photo/menueditor_item_7c2f34368fe44c45a025adc9fb274a2f_1733838072075219770.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-pork-belly-yakisoba-fried-noodles-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013343509795/photo/menueditor_item_01c205c4b9ca4f8b85a9f013228f411f_1733837662412930619.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-sukiyaki-beef-yakisoba-fried-noodles-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013353180246/photo/menueditor_item_22595db6c92c4a0d9511841142ffb6fe_1733837717548210859.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-teppan-grilled-pork-gyoza-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013385837032/photo/menueditor_item_daa24fdeb6254b09a6b0a7122d66fec4_1733837919058526870.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "botejyu-grab-teriyaki-chicken-salad-party-trays": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE2024121013255111840/photo/menueditor_item_ad4b872ac58c4794bad084ccdc0dd999_1733837132068638882.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/botejyu-sm-city-lipa-delivery/2-C2AWPAKYA23KGE",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-americano": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093536055109/photo/5564e943146548379c038502553460be_1733742786463952563.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-latte": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093536049210/photo/6dc1ae2094ae45ff96b7a51629476c38_1733740640652369352.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+      "checkedOn": "2026-12-24"
+    },
+    "communal-chocolate": {
+      "url": "https://huawei-food-cms.grab.com/compressed_webp/items/PHITE20240130093534088077/photo/5a854964c75d46d192c7dca241474b5f_1733743880182386794.webp",
+      "source": "https://food.grab.com/ph/en/restaurant/communal-by-variables-lipa-town-center-delivery/2-C6DGA2VASGDJNN",
+      "checkedOn": "2026-12-24"
+    }
+  }
+}
