@@ -165,7 +165,7 @@ let shared=null, sharedSdk=null, connected=false,pending=false, connecting=false
 async function sdk(){return sharedSdk??=await import('./lib/shared-order.js')}
 function remember(id){try{if(id)localStorage.setItem(ROOM_KEY,id);else localStorage.removeItem(ROOM_KEY)}catch{}}
 function stopSharing(keep=true){
- stopRoom?.();stopConnection?.();stopRoom=stopConnection=null;shared=null;connected=false;pending=false;remember(null);if(!keep){cart={};generalNote=''}render()
+ closeQr(); stopRoom?.();stopConnection?.();stopRoom=stopConnection=null;shared=null;connected=false;pending=false;remember(null);if(!keep){cart={};generalNote=''}render()
 }
 function applyRoom(room){if(!shared)return;if(!room){stopSharing();showToast('Shared order ended. Your latest items are kept locally.');return}
  const r=catalog?.restaurants.find(x=>x.id===room.restaurantId);
@@ -200,11 +200,97 @@ async function join(id,explicit=true){
  catch{sharedError='Could not join shared order. It may be full, ended, or offline. You can retry.'}
  finally{connecting=false;render()}
 }
-function promptJoin(){const raw=prompt('Paste the shared order invitation link from your partner.');if(!raw)return;const id=raw.trim().match(/(?:#join=)?([a-f0-9]{32})$/)?.[1];if(!id){alert('Invalid invitation link');return}if(summary().count&&!confirm('Joining replaces your current local order. Continue?'))return;join(id)}
+// Dialogs live outside the main view so live order updates cannot remove the scanner.
+let activeQrDialog=null;
+const closeQr=()=>activeQrDialog?.close();
+function qrDialog(title,description){
+ const previous=document.activeElement;
+ if(activeQrDialog){activeQrDialog.close();activeQrDialog.remove()}
+ const dialog=el('dialog',{class:'qr-dialog','aria-labelledby':'qr-dialog-title'});
+ const body=el('div',{class:'qr-body'},spread(el('h2',{id:'qr-dialog-title'},title),button('×',()=>dialog.close(),'qr-close',{'aria-label':'Close'})),text(description));
+ dialog.append(body);document.body.append(dialog);activeQrDialog=dialog;
+ dialog.addEventListener('close',()=>{if(activeQrDialog===dialog){activeQrDialog=null;previous?.focus?.()}dialog.remove()},{once:true});
+ dialog.showModal();return {dialog,body};
+}
+let qrModule;
+async function qrTools(){return qrModule??=await import('./lib/qr.js')}
+async function acceptInvite(raw){
+ const tools=await qrTools(),id=tools.parseInvite(raw,location.href);
+ if(!id){alert('This is not a valid MenuCache invitation.');return false}
+ if(summary().count&&!confirm('Joining replaces your current local order. Continue?'))return false;
+ closeQr();join(id);return true;
+}
+function manualJoin(){
+ const raw=prompt('Paste the MenuCache invitation link or room code.');
+ if(raw)acceptInvite(raw).catch(()=>alert('Scanner unavailable. Reopen MenuCache and try again.'));
+}
 async function invite(){
- if(!shared)return;const url=new URL(location.href);url.hash='join='+shared.id;
- try{if(navigator.share){await navigator.share({title:'MenuCache shared order',url:url.href});return}if(navigator.clipboard){await navigator.clipboard.writeText(url.href);showToast('Private invitation link copied');return}}catch(e){if(e.name==='AbortError')return}
- prompt('Copy this private invitation link',url.href)
+ if(!shared)return;
+ const {dialog,body}=qrDialog('Invite partner','Ask your partner to open Join shared order and scan this code.');
+ const canvas=el('canvas',{class:'invite-qr',role:'img','aria-label':'Private MenuCache invitation QR code'});
+ const status=text('Generating private QR code…','small');body.append(canvas,status);
+ try{
+   const tools=await qrTools();if(!dialog.open||!shared)return;
+   const url=tools.inviteUrl(shared.id,location.href);tools.paintQr(canvas,url);
+   status.textContent='Only share this code with your partner.';
+   body.append(button('Copy invite link',async()=>{
+     try{await navigator.clipboard.writeText(url);showToast('Private invitation link copied');status.textContent='Invitation link copied.'}
+     catch{prompt('Copy this private invitation link',url)}
+   },'button secondary'),button('Done',()=>dialog.close()));
+ }catch{status.textContent='Could not generate QR code. Please reopen the invitation.'}
+}
+function promptJoin(){
+ if(connecting||shared)return;
+ const {dialog,body}=qrDialog('Join shared order','Point your camera at your partner’s MenuCache QR code.');
+ const video=el('video',{class:'qr-video',autoplay:true,playsinline:true,muted:true,'aria-label':'Camera preview'});video.muted=true;
+ const preview=el('div',{class:'qr-preview'},video,el('div',{class:'qr-target','aria-hidden':'true'}));
+ const status=el('p',{class:'small',role:'status'},'Requesting camera access…');
+ const retry=button('Start camera',()=>startCamera(),'button secondary',{disabled:true});
+ body.append(preview,status,retry,button('Enter invitation link instead',()=>{stopCamera();manualJoin()},'button secondary'));
+ let stream=null,frame=0,epoch=0,checking=false,last=0;
+ const scratch=document.createElement('canvas'),ctx=scratch.getContext('2d',{willReadFrequently:true});
+ function stopCamera(){
+   epoch++;cancelAnimationFrame(frame);frame=0;
+   stream?.getTracks().forEach(track=>track.stop());stream=null;video.srcObject=null;
+   retry.disabled=false;
+ }
+ function hidden(){if(document.hidden){stopCamera();status.textContent='Camera paused. Tap Start camera to scan again.'}}
+ document.addEventListener('visibilitychange',hidden);
+ const pageHide=()=>dialog.close();
+ dialog.addEventListener('close',()=>{stopCamera();document.removeEventListener('visibilitychange',hidden);window.removeEventListener('pagehide',pageHide)},{once:true});
+ window.addEventListener('pagehide',pageHide,{once:true});
+ async function startCamera(){
+   if(!dialog.open)return;stopCamera();retry.disabled=true;checking=false;last=0;
+   const attempt=epoch;status.textContent='Requesting camera access…';
+   if(!navigator.mediaDevices?.getUserMedia||!ctx){status.textContent='Camera scanning is unavailable. Use the invitation link instead.';retry.disabled=false;return}
+   try{
+      // Permission is requested only from the user's Join/Start camera action.
+      const granted=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}},audio:false});
+      if(attempt!==epoch||!dialog.open||document.hidden){granted.getTracks().forEach(track=>track.stop());return}
+      stream=granted;video.srcObject=stream;await video.play();
+      const tools=await qrTools();if(attempt!==epoch||!dialog.open)return;
+      status.textContent='Keep the QR code inside the frame.';
+      function tick(now){
+        if(attempt!==epoch||!dialog.open)return;
+        if(!checking&&now-last>180&&video.readyState>=2&&video.videoWidth&&video.videoHeight){
+          last=now;const scale=Math.min(1,720/Math.max(video.videoWidth,video.videoHeight));
+          scratch.width=Math.max(1,Math.round(video.videoWidth*scale));scratch.height=Math.max(1,Math.round(video.videoHeight*scale));
+          try{ctx.drawImage(video,0,0,scratch.width,scratch.height);
+            const image=ctx.getImageData(0,0,scratch.width,scratch.height);
+            const raw=tools.decodeQr(image.data,scratch.width,scratch.height);
+            if(raw){
+              const id=tools.parseInvite(raw,location.href);
+              if(!id){status.textContent='Not a MenuCache invite. Keep scanning.'}
+              else{checking=true;stopCamera();status.textContent='QR code found.';acceptInvite(id).then(ok=>{if(!ok&&dialog.open)status.textContent='Tap Start camera to try again.'}).catch(()=>{if(dialog.open)status.textContent='Unable to join. Try again.'});return}
+            }
+          }catch{status.textContent='Keep the QR code in view.'}
+        }
+        frame=requestAnimationFrame(tick)
+      }
+      frame=requestAnimationFrame(tick)
+   }catch(error){if(attempt!==epoch)return;stopCamera();status.textContent=error?.name==='NotAllowedError'?'Camera permission was denied. Allow access or use the invitation link.':'Could not start the camera. Try again or use the invitation link.'}
+ }
+ startCamera();
 }
 async function mutate(change){
  if(!shared||!connected||pending){showToast('Wait until the shared order reconnects or finishes syncing.');return false}

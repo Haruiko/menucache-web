@@ -50,3 +50,14 @@ a{color:var(--accent);text-underline-offset:2px}
 @media(min-width:700px){.app{box-shadow:0 0 30px #23292212;min-height:100vh}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 .shared-panel{gap:8px}.live-status{font-size:13px;font-weight:650;color:var(--green)}
+
+/* Private QR invitation and camera scanner */
+.qr-dialog{width:min(92vw,420px);max-height:calc(100dvh - 40px);border:1px solid var(--line);border-radius:22px;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 20px 80px #1d251e42;overflow:auto}
+.qr-dialog::backdrop{background:#17231cc4}
+.qr-body{display:flex;flex-direction:column;gap:13px;padding:20px}
+.qr-body h2{font-size:21px}.qr-body .button{width:100%}
+.qr-close{flex-shrink:0;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--white);font-size:28px;line-height:1}
+.invite-qr{display:block;width:min(100%,280px);height:auto;aspect-ratio:1;margin:0 auto;border:1px solid var(--line);border-radius:14px;background:white;image-rendering:pixelated}
+.qr-preview{position:relative;aspect-ratio:1.11;background:#1f2923;border-radius:16px;overflow:hidden}
+.qr-video{width:100%;height:100%;display:block;object-fit:cover}
+.qr-target{position:absolute;width:66%;aspect-ratio:1;top:50%;left:50%;transform:translate(-50%,-50%);border:3px solid white;border-radius:14px;box-shadow:0 0 0 200px #0003;pointer-events:none}
