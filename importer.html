@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f3">
+<title>Menu importer · MenuCache</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#28342e;background:#faf8f3;line-height:1.5;color-scheme:light}
+*{box-sizing:border-box}body{margin:0}main{max-width:1040px;margin:auto;padding:24px 18px 60px}a{color:#a84a24}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}header a{font-size:14px;font-weight:600;text-decoration:none}.brand{font-weight:800;font-size:18px;letter-spacing:-.5px}h1{font-size:clamp(28px,5vw,40px);line-height:1.1;letter-spacing:-1.1px;margin:0 0 8px}h2{font-size:20px;margin:0 0 12px}p{margin:8px 0 16px}.muted,small{color:#69746d;font-size:14px}.panel{background:white;border:1px solid #e4e2da;border-radius:16px;padding:20px;margin-top:20px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}label{display:grid;gap:5px;font-size:14px;font-weight:600}input,textarea,select{font:inherit;color:inherit;background:#fff;border:1px solid #d8dcd5;border-radius:8px;padding:10px;width:100%;min-width:0}textarea{resize:vertical;min-height:160px;font-family:ui-monospace,monospace;font-size:13px}button,.button{font:inherit;display:inline-flex;align-items:center;justify-content:center;background:#c45125;color:white;border:1px solid transparent;border-radius:9px;padding:10px 16px;font-weight:650;cursor:pointer;text-decoration:none;min-height:44px}button.secondary,.button.secondary{background:white;color:#38463c;border-color:#d8dcd5}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #efa774;outline-offset:2px}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:900px;font-size:14px}th{text-align:left;color:#69746d;font-size:12px;padding:10px 5px}td{padding:6px;border-top:1px solid #e9ebe5;vertical-align:top}td input{padding:8px;font-size:13px}td button{padding:5px 10px;min-height:36px}td:nth-child(1){min-width:200px}td:nth-child(2){min-width:140px}td:nth-child(3){width:95px}td:nth-child(4){min-width:110px}td:nth-child(5),td:nth-child(6){min-width:160px}.status{padding:12px;border-radius:8px;background:#edf3e9;color:#2c4932;white-space:pre-wrap;overflow-wrap:anywhere}.status.error{background:#fff0ea;color:#9d331a}.check{display:flex;align-items:center;gap:10px;font-weight:500}.check input{width:20px;height:20px;flex:none}.hidden,[hidden]{display:none!important}details{margin:12px 0}summary{cursor:pointer;font-weight:600;font-size:14px}pre{white-space:pre-wrap;background:#f5f5f0;padding:12px;border-radius:8px;font-size:13px}#output{min-height:90px}footer{margin:25px 0;color:#69746d;font-size:13px}@media(max-width:600px){.fields{grid-template-columns:1fr}.panel{padding:15px}main{padding:16px 12px 40px}header{margin-bottom:16px}.actions button,.actions .button{flex:1}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="./" class="brand">MenuCache</a><a href="./">← Back to restaurants</a></header>
+<h1>Menu importer</h1>
+<p class="muted">Turn a menu you have permission to use into a new restaurant in MenuCache. Review the dishes before exporting the catalog.</p>
+<section class="panel">
+<h2>Restaurant details</h2>
+<div id="catalogStatus" class="status" role="status">Checking the live catalog…</div>
+<div class="fields" style="margin-top:16px">
+<label>Restaurant name<input id="restaurantName" placeholder="Restaurant name" maxlength="120"></label>
+<label>Branch / location<input id="location" placeholder="SM City Lipa" maxlength="160"></label>
+<label>Cuisine<input id="cuisine" placeholder="Japanese cuisine" maxlength="100"></label>
+<label>Menu source URL (required for images)<input id="source" type="url" placeholder="https://…" maxlength="2048"></label>
+<label>Price source<select id="priceSource"><option value="Menu prices">Menu prices</option><option value="GrabFood delivery prices">GrabFood delivery prices (estimated)</option><option value="User-provided prices">User-provided prices</option></select></label>
+</div>
+</section>
+<section class="panel">
+<h2>Import dishes</h2>
+<p class="muted">Paste a text list, a CSV/TSV table or a JSON array, or choose a matching file. Leave unlisted prices blank. Use the same dish name for size variants.</p>
+<label for="raw">Menu data</label><textarea id="raw" spellcheck="false" placeholder="# Coffee&#10;Iced Latte | 150 | Regular&#10;Iced Latte | 180 | Large&#10;# Pastries&#10;Croissant | 95"></textarea>
+<div class="actions"><label>Open .txt, .csv, .tsv, .json file<input id="file" type="file" accept=".txt,.csv,.tsv,.json,text/plain,text/csv,application/json"></label></div>
+<details><summary>Formats and examples</summary>
+<p class="muted">Text: use a # category heading and one item per line. Fields are name | price | variant | image URL | description. A single line like “Iced Latte ₱150” also works. Only include image URLs you have permission to use.</p>
+<pre># Coffee
+Iced Latte | 150 | Regular
+Iced Latte | 180 | Large
+# Pastries
+Croissant | 95
+Muffin |</pre>
+<p class="muted">CSV and TSV must include a header. JSON uses the same field names. Only name and category are required (plain text defaults to Menu if no heading is given).</p>
+<pre>name,category,price,variant,imageUrl,description
+Iced Latte,Coffee,150,Regular,,
+Iced Latte,Coffee,180,Large,,</pre>
+</details>
+<div class="actions"><button id="parse">Import and review</button><button id="sample" class="secondary">Load example</button><button id="prompt" class="secondary">Copy ChatGPT extraction prompt</button></div>
+<p id="parseStatus" class="status" role="status" hidden></p>
+</section>
+<section class="panel" id="review" hidden>
+<h2>Review menu</h2>
+<p class="muted" id="count"></p>
+<div class="table-wrap"><table><thead><tr><th>Dish name</th><th>Category</th><th>Price (₱)</th><th>Variant</th><th>Image URL</th><th>Description</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="actions"><button id="add" class="secondary">+ Add row</button></div>
+<p class="muted">Check the original menu. Delivery prices may differ from dine-in prices. This importer adds a new branch, not an update to an existing branch.</p>
+<label class="check"><input type="checkbox" id="confirmed">I reviewed these items and have permission to publish this menu data and any images.</label>
+<div class="actions"><button id="generate">Prepare updated catalog</button></div>
+<p id="reviewStatus" class="status" role="status" hidden></p>
+</section>
+<section class="panel" id="export" hidden>
+<h2>Publish the catalog</h2>
+<p>All existing restaurants and photos are preserved. The new restaurant is appended to the latest catalog. No GitHub password or access token is needed.</p>
+<ol><li>Download or copy the updated catalog.</li><li>Open the GitHub editor below. Sign in as the repository owner, replace the contents of <code>catalog.json</code>, and review the diff. If someone changed the catalog since export, regenerate instead.</li><li>Commit the changes to the main branch. Reopen MenuCache to load the new menu.</li></ol>
+<div class="actions"><button id="download">Download catalog.json</button><button id="copy" class="secondary">Copy catalog JSON</button><a class="button secondary" href="https://github.com/Haruiko/menucache-data/edit/main/catalog.json" target="_blank" rel="noopener noreferrer">Open GitHub editor ↗</a></div>
+<p id="exportStatus" class="status" role="status" hidden></p>
+<label for="output">Generated catalog (read-only)</label><textarea id="output" readonly spellcheck="false"></textarea>
+</section>
+<footer>No direct Grab API connection. Your input stays in your browser until you choose to publish through GitHub.</footer>
+</main>
+<script>
+'use strict';
+const catalogUrl='https://raw.githubusercontent.com/Haruiko/menucache-data/main/catalog.json';
+const fields=['name','category','price','variant','imageUrl','description'];
+const trim=v=>String(v??'').trim();
+const norm=v=>trim(v).normalize('NFKC').toLowerCase().replace(/\s+/g,' ');
+const slug=v=>norm(v).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,110);
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Manila',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+function safeUrl(v,label){
+  if(!trim(v))return '';
+  let u;try{u=new URL(trim(v));}catch{throw Error(label+' must be a valid HTTPS URL.');}
+  if(u.protocol!=='https:'||u.username||u.password||!/^https:\/\/[a-zA-Z0-9.-]+(?:\/[^\s?#]*)?$/.test(u.href))throw Error(label+' must be an HTTPS URL without credentials, query parameters, or fragments.');
+  return u.href;
+}
+function parsePrice(v){
+  const s=trim(v);if(!s||/^(null|n\/a|price not listed|unlisted|—|-)$/i.test(s))return null;
+  const clean=s.replace(/^(₱|PHP|P)\s*/i,'').replace(/,/g,'').trim();
+  if(!/^\d+(\.\d{1,2})?$/.test(clean)||!Number.isFinite(Number(clean))||Number(clean)>1000000)throw Error('Invalid price: '+s);
+  return Number(clean);
+}
+function delimited(s,sep){
+  let res=[],row=[],val='',quoted=false;
+  for(let i=0;i<s.length;i++){const c=s[i];
+    if(quoted){if(c==='"'){if(s[i+1]==='"'){val+='"';i++;}else quoted=false;}else val+=c;continue;}
+    if(c==='"'&&val===''){quoted=true;continue;}
+    if(c===sep){row.push(val);val='';continue;}
+    if(c==='\n'){row.push(val.replace(/\r$/,''));if(row.some(x=>trim(x)))res.push(row);row=[];val='';continue;}
+    val+=c;
+  }
+  if(quoted)throw Error('A quoted table cell was not closed.');
+  row.push(val.replace(/\r$/,''));if(row.some(x=>trim(x)))res.push(row);
+  return res;
+}
+function parseInput(source){
+  const s=trim(source).replace(/^\uFEFF/,'');if(!s)throw Error('Paste or upload a menu first.');
+  let raw;
+  if(s.startsWith('[')||s.startsWith('{')){
+    const obj=JSON.parse(s);raw=Array.isArray(obj)?obj:obj.items;
+    if(!Array.isArray(raw))throw Error('JSON must be an array of dishes or an object with an items array.');
+  }else{
+    const first=s.split(/\r?\n/)[0];const sep=first.includes('\t')?'\t':',';
+    const header=delimited(first,sep)[0]?.map(x=>norm(x));
+    if(header?.includes('name')&&header.includes('category')){
+      const table=delimited(s,sep);const keys=table.shift().map(x=>norm(x));
+      raw=table.map((r,i)=>{if(r.length!==keys.length)throw Error('Table row '+(i+2)+' has the wrong number of columns.');return Object.fromEntries(keys.map((k,j)=>[k,r[j]]));});
+    }else{
+      let category='Menu';raw=[];
+      for(const line of s.split(/\r?\n/)){const l=trim(line);if(!l)continue;if(l.startsWith('#')){category=trim(l.replace(/^#+/,''));if(!category)throw Error('A category heading is empty.');continue;}
+        if(l.includes('|')){const parts=l.split('|');if(parts.length>5)throw Error('Too many fields: '+l);const [name,price,variant,imageUrl,description]=parts;raw.push({name,category,price,variant,imageUrl,description});}
+        else{const m=l.match(/^(.*?)\s+(?:₱|PHP\s*|P\s*)([\d,]+(?:\.\d{1,2})?)$/i);raw.push({name:m?m[1]:l,category,price:m?m[2]:''});}
+      }
+    }
+  }
+  if(!raw.length||raw.length>2000)throw Error('Import between 1 and 2,000 dishes at a time.');
+  return raw.map((x,i)=>{
+    if(!x||typeof x!=='object'||Array.isArray(x))throw Error('Invalid dish at row '+(i+1));
+    return {name:trim(x.name),category:trim(x.category),price:trim(x.price),variant:trim(x.variant),imageUrl:trim(x.imageUrl??x.imageurl),description:trim(x.description)};
+  });
+}
+function validateCatalog(c){
+  if(c?.schemaVersion!==1||!Array.isArray(c.restaurants)||!c.photos||Array.isArray(c.photos)||typeof c.photos!=='object'||c.restaurants.some(r=>!Array.isArray(r.menu)))throw Error('Unexpected live catalog format. Nothing will be overwritten.');
+  return c;
+}
+function mergeCatalog(c,meta,rows,date){
+  validateCatalog(c);
+  const name=trim(meta.name),location=trim(meta.location),cuisine=trim(meta.cuisine);
+  if(!name||!location||!cuisine)throw Error('Fill in the restaurant name, location and cuisine.');
+  const rid=slug(name+' '+location);
+  if(!rid)throw Error('Restaurant ID could not be generated. Use a name or location with letters or numbers.');
+  if(c.restaurants.some(r=>r.id===rid||(norm(r.name)===norm(name)&&norm(r.location)===norm(location))))throw Error('This restaurant branch already exists. No existing menu will be overwritten.');
+  const source=safeUrl(meta.source,'Menu source');
+  if(!rows.length||rows.length>2000)throw Error('Review between 1 and 2,000 items.');
+  const items=rows.map((row,i)=>{
+    const r=Object.fromEntries(fields.map(k=>[k,trim(row[k])]));
+    if(!r.name||!r.category)throw Error('Row '+(i+1)+' needs a dish name and category.');
+    try{r.price=parsePrice(r.price);r.imageUrl=safeUrl(r.imageUrl,'Image URL');}catch(e){throw Error('Row '+(i+1)+': '+e.message);}
+    if(r.imageUrl&&!source)throw Error('Row '+(i+1)+': provide the menu source URL for images.');
+    return r;
+  });
+  const families=new Map(),keys=new Set();
+  for(const r of items){const key=norm(r.category)+'\u0000'+norm(r.name);const option=key+'\u0000'+norm(r.variant);
+    if(keys.has(option))throw Error('Duplicate dish/variant: '+r.name+' '+r.variant+' ('+r.category+'). Remove or rename the duplicate.');
+    keys.add(option);if(!families.has(key))families.set(key,[]);families.get(key).push(r);
+  }
+  for(const family of families.values())if(family.length>1&&family.some(r=>!r.variant))throw Error('All options for '+family[0].name+' need distinct variant labels.');
+  const existing=new Set(c.restaurants.flatMap(r=>r.menu.map(m=>m.id)));
+  for(const id of Object.keys(c.photos))existing.add(id);
+  const photos={...c.photos},menu=[];
+  function unique(base){let id=base,n=2;while(existing.has(id))id=base+'-'+n++;existing.add(id);return id;}
+  for(const family of families.values()){
+    const first=family[0],base=rid+'-'+(slug(first.category+' '+first.name)||'dish');
+    let familyId='';
+    family.forEach((r,i)=>{
+      const id=unique(base+(r.variant?'-'+(slug(r.variant)||'option'):''));
+      if(i===0)familyId='variant:'+id;
+      const dish={id,name:r.name+(r.variant?' ('+r.variant+')':''),category:r.category,categories:[r.category],description:r.description,price:r.price};
+      if(r.variant) dish.variant={familyId,name:first.name,label:r.variant,order:i};
+      if(r.imageUrl)photos[id]={url:r.imageUrl,source,checkedOn:date};
+      menu.push(dish);
+    });
+  }
+  const restaurant={id:rid,name,cuisine,location,color:'#E1E6D5',...(source?{menuSource:{url:source,checkedOn:date}}:{}),...(source&&items.some(r=>r.price!==null)?{priceSource:{url:source,checkedOn:date,label:meta.priceSource||'Menu prices'}}:{}),menu};
+  return {...c,updatedAt:date,restaurants:[...c.restaurants,restaurant],photos};
+}
+</script>
+<script type="module">
+import {parseCatalog} from './lib/catalog.js';
+const $=id=>document.getElementById(id);
+let rows=[],output='';
+const extractionPrompt='Convert this authorized restaurant menu into a JSON array. Each object must have name, category, price (number in PHP or null), variant (size/option or empty), imageUrl (verified permitted HTTPS URL or empty), and description (or empty). Use one object per actual option, the same base dish name for variants, and do not invent missing prices, descriptions, images or items. Remove exact duplicates within each category. Return only JSON.';
+function status(id,message,error=false){const el=$(id);el.hidden=false;el.textContent=message;el.classList.toggle('error',error);}
+async function liveCatalog(){const res=await fetch(catalogUrl,{cache:'no-store',credentials:'omit'});if(!res.ok)throw Error('Live catalog could not be loaded (HTTP '+res.status+').');return parseCatalog(await res.text());}
+function invalidate(){output='';$('export').hidden=true;$('output').value='';$('confirmed').checked=false;}
+function renderRows(){
+  $('review').hidden=false;$('rows').replaceChildren();
+  rows.forEach((row,i)=>{const tr=document.createElement('tr');
+    for(const k of fields){const td=document.createElement('td'),inp=document.createElement('input');inp.value=row[k];inp.setAttribute('aria-label','Row '+(i+1)+' '+k);if(k==='price')inp.inputMode='decimal';inp.addEventListener('input',()=>{row[k]=inp.value;invalidate();});td.append(inp);tr.append(td);}
+    const td=document.createElement('td'),btn=document.createElement('button');btn.type='button';btn.className='secondary';btn.textContent='×';btn.setAttribute('aria-label','Remove row '+(i+1));btn.addEventListener('click',()=>{rows.splice(i,1);invalidate();renderRows();});td.append(btn);tr.append(td);$('rows').append(tr);
+  });
+  $('count').textContent=rows.length+' item options · edit or remove anything that is incorrect.';
+}
+async function copyText(text){try{await navigator.clipboard.writeText(text);return true;}catch{return false;}}
+$('file').addEventListener('change',async()=>{const f=$('file').files[0];if(!f)return;try{if(f.size>5*1024*1024)throw Error('Choose a text file smaller than 5 MB.');$('raw').value=await f.text();invalidate();$('review').hidden=true;status('parseStatus','File loaded. Select Import and review.');}catch(e){status('parseStatus',e.message,true);}});
+$('sample').onclick=()=>{$('raw').value='# Coffee\nIced Latte | 150 | Regular\nIced Latte | 180 | Large\n# Pastries\nCroissant | 95\nMuffin |';invalidate();$('review').hidden=true;status('parseStatus','Example loaded. Replace with the real menu before publishing.');};
+$('prompt').onclick=async()=>{if(await copyText(extractionPrompt))status('parseStatus','Prompt copied. Paste it into ChatGPT along with the menu.');else status('parseStatus',extractionPrompt);};
+$('parse').onclick=()=>{invalidate();try{rows=parseInput($('raw').value);renderRows();status('parseStatus','Imported '+rows.length+' rows. Review all fields below.');$('review').scrollIntoView({behavior:'smooth'});}catch(e){$('review').hidden=true;status('parseStatus',e.message,true);}};
+$('add').onclick=()=>{rows.push({name:'',category:'',price:'',variant:'',imageUrl:'',description:''});invalidate();renderRows();};
+for(const id of ['restaurantName','location','cuisine','source','priceSource'])$(id).addEventListener('input',invalidate);
+$('raw').addEventListener('input',()=>{invalidate();$('review').hidden=true;});
+$('confirmed').onchange=()=>{if(!$('confirmed').checked){output='';$('export').hidden=true;}};
+$('generate').onclick=async()=>{
+  if(!$('confirmed').checked){status('reviewStatus','Please confirm your review first.',true);return;}
+  const button=$('generate');button.disabled=true;const snapshot=JSON.stringify(rows),meta={name:$('restaurantName').value,location:$('location').value,cuisine:$('cuisine').value,source:$('source').value,priceSource:$('priceSource').value};
+  status('reviewStatus','Loading the latest catalog…');
+  try{const c=await liveCatalog();if(!$('confirmed').checked||snapshot!==JSON.stringify(rows)||Object.entries(meta).some(([k,v])=>v!==$(k==='name'?'restaurantName':k).value))throw Error('The form changed during export. Review it again.');
+    const result=mergeCatalog(c,meta,rows,today());
+    const generated=JSON.stringify(result,null,2)+'\n';parseCatalog(generated);output=generated;$('output').value=output;$('export').hidden=false;
+    status('reviewStatus','Ready: '+rows.length+' options added. '+c.restaurants.length+' existing restaurants preserved. Nothing published yet.');$('export').scrollIntoView({behavior:'smooth'});
+  }catch(e){output='';$('export').hidden=true;status('reviewStatus',e.message,true);}finally{button.disabled=false;}
+};
+$('download').onclick=()=>{if(!output)return;const url=URL.createObjectURL(new Blob([output],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='catalog.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);status('exportStatus','Catalog prepared for download. Review and commit it in GitHub to publish.');};
+$('copy').onclick=async()=>{if(!output)return;if(await copyText(output))status('exportStatus','Copied. Paste into the GitHub catalog editor and review before committing.');else{$('output').focus();$('output').select();status('exportStatus','Clipboard unavailable. Copy the selected text manually.');}};
+liveCatalog().then(c=>status('catalogStatus',c.restaurants.length+' existing restaurants loaded. They will be preserved.')).catch(e=>status('catalogStatus',e.message+' You can still prepare dishes and retry before export.',true));
+</script>
+</body>
+</html>
